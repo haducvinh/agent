@@ -1,28 +1,31 @@
-Flight Deals from JFK to LHR - June 2025:
+# One-Way Non-Stop Flights from JFK to LHR in June 2026
 
-1. Airline: Virgin Atlantic
-   - Price: $497
-   - Non-stop
-   - In-flight amenities: meals, drinks, entertainment, WiFi
+## Flight Deals
 
-2. Airline: JetBlue
-   - Price: $314
-   - Non-stop
-   - Booking available now
+1. **Airline:** American Airlines  
+   **Departure:** JFK  
+   **Arrival:** LHR  
+   **Date:** 08/12/2026  
+   **Price:** $370  
+   **Notes:** Non-stop, great onboard service with food and entertainment.
 
-3. Airline: Delta
-   - Price: $239
-   - Non-stop
-   - Additional services: earns airline miles
+2. **Airline:** Delta Airlines  
+   **Departure:** JFK  
+   **Arrival:** LHR  
+   **Date:** 09/28/2026  
+   **Price:** $800  
+   **Notes:** Non-stop, high reputation for customer service.
 
-4. Airline: SWISS
-   - Price: $402
-   - Non-stop
-   - Comfortable seating and great service
+3. **Airline:** British Airways  
+   **Departure:** JFK  
+   **Arrival:** LHR  
+   **Date:** Various throughout June 2026  
+   **Price:** Starting from $263  
+   **Notes:** Well-rated for comfort and amenities.
 
-5. Airline: United Airlines
-   - Price: $450
-   - Non-stop
-   - Great onboard experience
-
-Best Deal: JetBlue at $314 for a non-stop flight from JFK to LHR. 
+4. **Airline:** Virgin Atlantic  
+   **Departure:** JFK  
+   **Arrival:** LHR  
+   **Date:** Various throughout June 2026  
+   **Price:** From $370  
+   **Notes:** Stylish service and good fares.

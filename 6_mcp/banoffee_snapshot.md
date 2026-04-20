@@ -1,0 +1,17 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "Skip to main content":
+      - /url: "#site-main"
+    - iframe [ref=e11]:
+      
+    - generic [ref=e14]
+    - link "Good Food logo in black" [ref=e48] [cursor=pointer]:
+      - /url: https://www.bbcgoodfood.com
+    - navigation "Main" [ref=e52]
+    - main [ref=e91]
+    - generic [ref=e1807]
+    - contentinfo [ref=e1856]
+  - alert [ref=e2043]
+  - generic [ref=e2044]:
+    - button [ref=e2045] [cursor=pointer]
+    - generic [ref=e2051]

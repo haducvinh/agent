@@ -1,0 +1,1412 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - link "Skip to main content":
+      - /url: "#site-main"
+    - generic [ref=e10]:
+      - iframe [ref=e11]:
+        - generic [ref=f196e3]:
+          - link [ref=f196e4] [cursor=pointer]:
+            - /url: https://www.googleadservices.com/pagead/aclk?sa=L&ai=C_WFO9K3YabuJKZqTmsMP85fNsA_-m8ijhgGZnq2LkxPVroyozAEQASD64bEgYL-N9AWgAe-nk9EDyAEC4AIAqAMByAMIqgTRAk_QY1WkVpyKaaSPvlEMvBGpjs2zfu4zc69JeV3-dhPv54cg3YyEXWs-akKosLkRKwdBn_JZ6m9FqrqV0g3-Dvej3K0HjUHYed022SxRUwRJ_LgaIvfgwYhNBZ1IXAWxFzW-rHwKE3HDibE8MZbcOIuGxZiSSAPCxILjnwIkMU0PF5YMlu0Ioe5OZrCOK5QF5Temwepyf70RBmXuzZKdoIpBG1_QPZRjxBYafTPm6aayRNaJB4eCQHaFfoT9m0qnNonFoiHEcQ8rgR70c3BmrC3rXsn6hmWY3928MdCKh4N4AMcMQdM0WHIbk2viK_2YeBL6gFAC4bRXcu8-_UHQQ_R7netPqkqqshoOKkJC0n_a5JE4I-nvw2ErQ7O2wBJOEX2LyaPiWyxZYsWyJjD5s6OfRoB5h-yLZq5rvr6VBoSYwLEQ9HxSGD1PSViAtwi9uPrABP_oyOGBBeAEAYgFpNXk3AKgBgKAB_nX7C6oB6fMsQKoB6a-G6gHzM6xAqgH89EbqAeW2BuoB6qbsQKoB47OG6gHk9gbqAfw4BuoB-6WsQKoB_6esQKoB6--sQKoB5rhsQKoB9XJG6gH2baxAqgHmgaoB_-esQKoB9-fsQKoB_jCsQKoB_vCsQLYBwHSCDIIgOGAEBABGJ0BMgiqgoCAgICACDoOgMADgICEgICUruADqAdIvf3BOljCm-ai6OKTA7EJzF0MYa2phkuACgOYCwHICwGqDQJTR8gNAeINEwjwu-ei6OKTAxWaiWYCHfNLE_bqDRMIxKXpoujikwMVmolmAh3zSxP28A0CiA7___________8B2BMN0BUByhYCCgD4FgGAFwGyFxAYASoKMzMyNjE2OTQ3N1AGuhcCOAGqGBcJAAAAAECJCEESCjMzMjYxNjk0NzcYAbIYCRICkVQYAiIBANAYAcIZAggB&ae=1&gclid=EAIaIQobChMIu9PqoujikwMVmolmAh3zSxP2EAEYASAAEgKpZ_D_BwE&num=1&cid=CAQSbwAFq6B9T0lQp1klXhNY7rTFuO6IDwXMDoToHYxQpZEuVouiBTAy-7psRDFPZkr4H0Q2_O2C5NfA1yPJjWD_U7ehwOTDZXDRc0ywjsGPcxnPI8XWZipsMH8n5-pADwgYGvE9D9w-u_qSknq9DariLRgB&sig=AOD64_07WPI5C0JV23debJGpnFWHGvk3Eg&client=ca-pub-4449341246402301&rf=5&nx=CLICK_X&ny=CLICK_Y&uap=UACH(platform)&uapv=UACH(platformVersion)&uaa=UACH(architecture)&uam=UACH(model)&uafv=UACH(uaFullVersion)&uab=UACH(bitness)&uaw=UACH(wow64)&uafvl=UACH(fullVersionList)&nb=2&adurl=https://capellahotels.com/en/capella-singapore/offers%3Fgad_source%3D5%26gad_campaignid%3D731458212%26gclid%3DEAIaIQobChMIu9PqoujikwMVmolmAh3zSxP2EAEYASAAEgKpZ_D_BwE
+          - generic [ref=f196e6]:
+            - link [ref=f196e8] [cursor=pointer]:
+              - /url: https://adssettings.google.com/whythisad?source=display&reasons=AXhJPLJSzLAhbxd-nQrJQnP222hAcmrfSGOC5qTcM4oq2IWIM_MnVPvHO-nY9piG2A-6C5HdqHCcgL9MkZCbM_qjfb8rUF1gS7W2C-itg9cRtz7ltfj7N9NVou5JXtsUKajhFZB6kcTf09oRWbhQG2hZ0mVir3duBPOAIK50UQcqTJT0V791tRwIm_O-1wp77TiLkmGtX2gO5KWx4pE6qOiyr3xFSAL2aY9usEq5tF49N299HtSLKLl_R6CBTLdcG5sbDoWQYJH7XD5MidJaYwo07eJu4ceL4Be_xT1SJgkJa89_HR5_HOfEh4RAAY6xJUMFoHoIVKNnxzGIg3LuP-VYmtKGngSeLEhEf3kNS2Bq4u1EAASiQfVHEDuqPCmnBH-Pcryppxy2HuVcPJdfObolnet_GwWFjTcGaWfLe6dz9wN8yyqxctVa6fLtGiviCqGw8QsEdaSGUuca2X3DnYqbMXUzMrpWLlIy6OOArAdpAbEfyY51TR4cQ5oDIQW5a4ri1hyWObemxtvKI8lOKxCr-9yKUddmNGrY6eAXWh9IFXYXb29YkAtIL7yxqq-Q8eXCMmruU7dS7216IkVKFskcD3LwufdJQMkNHEo5CWFtgs4o_UOPSVULzgl-xtm8emIOOVy4OwWM-vYUzIV3vAIcnDdeqy8Jn6ZchX4lfFPH7FXupHW66bW5YxEEBA2iZE5fWloswyVGZfA4zuFr6vNzhcg5whJf6vnF1aFkgtipFJrTQVCvkgM2kb4kURWsMi5vZvmDMX6ApATtMtx6yNehsVRcabffu7DO3VdUtR590r-8pc4JpQ8Y0Uy-0Q6eBL0l0iJyL-IO8QfYiOF980-YDairz329GEQyubhX4lWYi44FvgZrTXRgBgYav92m-EFZUS9v7XmW6XEAys-RHrMC32VLXgbJRY7o5EAoQTEJmO5Dt6434yVCN5taYIUGtU5DhJnVbcE3XHVWDXjXLTFhvyvAnlWZ_iNk4mRrSQXTqZLpbRkZufhQeZYhbSs0_mv6GFqDNf7W8u5_JNPnkImJm-RP_iRowqQVjyJc5IufA-bEgx_25bP6j5lMhQK2TTnp14NdDUCRtb2ozf8jK-SKikS1k5G28YZbu4Uxf5nR0dh8_j1KN2gnzy2oYhlXxy-UG3O2y8Jbrfjh078Kz18kc5pZPVdoiZxyMBV-3uaK-3o1zQ7GRmCvCrw31J1U9K3flGZndL9AlcYdsVtwn_D6b-keahZwH7nMSAGDAcmnTn-TUai-3-UOXzc7qkfBv8DEfrY_OA6lkbHjgAIlssEvOR89Z5MkuBQ7ijSOyL4X9xUmZX507xJivwFqGWR5h8IxhFwnHkyk754D4WMiFiK-IFzRhj1rPo_9xGma_MXlryix_aKNxZr7dVTbryKSBRBzyO5Gmt6qSOGUVRlRpArW9KQa5HCfAqkcslyBsLbcpbkFpiPFS3YoNRhmB6a59f_qtw1bp0MEE3m5npR19k4WkLBGFXczI492mQHXbaMCGyNKjY2PBuF8logJSUOMtJhnRjaLiThHmyk4CTmf89R0GzeN8pbCv0O9g_83qnlhoIYuqagbRAeLca6GU-XYmHVgMsXvQOer__aAx5wGN7fQs2V5WT36ICGZf8DjOWsT-h6II1JmIO6j-sHoY5NTm-tgPc4rBdK3XppsbjTnFe8jNfnosQxuI2-n8E_Nq0u4TDUcpYq3e56T1Z-voL_kaS_rK5ADQlY-WfojYrYYBpxkZBAdhq_slnsEY2PkKmdFvmJvdk1NXnyCnAp4o-9U01NCypSLlJbpoujnzwrYTw4fW5XseOyhGfQvyD5bKBK_OEhvgyxc3-2EFq8Py4tCoktg2RxvFF5n_NwdOiLT5Z0RPRhmzOKfB-RYsL20Bm1XpqRlhygfUzvYcvrJ8T-8ZD10jzv3N9M1Yd4Dl45oF3zwOYAyKD7cvwLj3J74rFoyGtHeUCVjiyFPA8X0b9vmo51RP3W1MkFElApV_WJg6gCfTy8MKAlkMGjTw7taGVbF9l6cwgMldUgqLg4R7_Tk7oCk6RlkGxv4CbvXEg01pPEVMaeRiYmzE3vzvWF4TZxSQR2z5dBLMmTH4zN2yKjgVssr-OkTA_2Jb_W3mYM_GLU96R2zaDFh7hm_745-2TBgbHxhF75QZ1EOlOFZlwdyfBRkdMPLX0gfhrklC28oi8_YQ14Cb6zT-zGfIKUuTmIOvRt9Wuq6PvvzDzxjhCJogPUyRSFfm-kRGBHj_GEaL5FU52vsjM4nhi4Rb70K7g8U2qhdvPZ6mU7xGreH9H1QIyfrRLpa4Gqh17r7d6a42-wvWKKi_DfNIvUnxjFfWp-6_1fo4cs-hRHCXt_M9dXM28UPthJUCZjv2rPKGjf_lvwxZ2q1JszvzrfLt_VB_8pxNfIzRRU2p-OhByP7-fyYyGfOrlCdryEy2dx6iEdyGt4DSIA&opi=122715837
+              - img [ref=f196e10]
+            - link [ref=f196e12] [cursor=pointer]:
+              - /url: https://adssettings.google.com/whythisad?source=display&reasons=AXhJPLJSzLAhbxd-nQrJQnP222hAcmrfSGOC5qTcM4oq2IWIM_MnVPvHO-nY9piG2A-6C5HdqHCcgL9MkZCbM_qjfb8rUF1gS7W2C-itg9cRtz7ltfj7N9NVou5JXtsUKajhFZB6kcTf09oRWbhQG2hZ0mVir3duBPOAIK50UQcqTJT0V791tRwIm_O-1wp77TiLkmGtX2gO5KWx4pE6qOiyr3xFSAL2aY9usEq5tF49N299HtSLKLl_R6CBTLdcG5sbDoWQYJH7XD5MidJaYwo07eJu4ceL4Be_xT1SJgkJa89_HR5_HOfEh4RAAY6xJUMFoHoIVKNnxzGIg3LuP-VYmtKGngSeLEhEf3kNS2Bq4u1EAASiQfVHEDuqPCmnBH-Pcryppxy2HuVcPJdfObolnet_GwWFjTcGaWfLe6dz9wN8yyqxctVa6fLtGiviCqGw8QsEdaSGUuca2X3DnYqbMXUzMrpWLlIy6OOArAdpAbEfyY51TR4cQ5oDIQW5a4ri1hyWObemxtvKI8lOKxCr-9yKUddmNGrY6eAXWh9IFXYXb29YkAtIL7yxqq-Q8eXCMmruU7dS7216IkVKFskcD3LwufdJQMkNHEo5CWFtgs4o_UOPSVULzgl-xtm8emIOOVy4OwWM-vYUzIV3vAIcnDdeqy8Jn6ZchX4lfFPH7FXupHW66bW5YxEEBA2iZE5fWloswyVGZfA4zuFr6vNzhcg5whJf6vnF1aFkgtipFJrTQVCvkgM2kb4kURWsMi5vZvmDMX6ApATtMtx6yNehsVRcabffu7DO3VdUtR590r-8pc4JpQ8Y0Uy-0Q6eBL0l0iJyL-IO8QfYiOF980-YDairz329GEQyubhX4lWYi44FvgZrTXRgBgYav92m-EFZUS9v7XmW6XEAys-RHrMC32VLXgbJRY7o5EAoQTEJmO5Dt6434yVCN5taYIUGtU5DhJnVbcE3XHVWDXjXLTFhvyvAnlWZ_iNk4mRrSQXTqZLpbRkZufhQeZYhbSs0_mv6GFqDNf7W8u5_JNPnkImJm-RP_iRowqQVjyJc5IufA-bEgx_25bP6j5lMhQK2TTnp14NdDUCRtb2ozf8jK-SKikS1k5G28YZbu4Uxf5nR0dh8_j1KN2gnzy2oYhlXxy-UG3O2y8Jbrfjh078Kz18kc5pZPVdoiZxyMBV-3uaK-3o1zQ7GRmCvCrw31J1U9K3flGZndL9AlcYdsVtwn_D6b-keahZwH7nMSAGDAcmnTn-TUai-3-UOXzc7qkfBv8DEfrY_OA6lkbHjgAIlssEvOR89Z5MkuBQ7ijSOyL4X9xUmZX507xJivwFqGWR5h8IxhFwnHkyk754D4WMiFiK-IFzRhj1rPo_9xGma_MXlryix_aKNxZr7dVTbryKSBRBzyO5Gmt6qSOGUVRlRpArW9KQa5HCfAqkcslyBsLbcpbkFpiPFS3YoNRhmB6a59f_qtw1bp0MEE3m5npR19k4WkLBGFXczI492mQHXbaMCGyNKjY2PBuF8logJSUOMtJhnRjaLiThHmyk4CTmf89R0GzeN8pbCv0O9g_83qnlhoIYuqagbRAeLca6GU-XYmHVgMsXvQOer__aAx5wGN7fQs2V5WT36ICGZf8DjOWsT-h6II1JmIO6j-sHoY5NTm-tgPc4rBdK3XppsbjTnFe8jNfnosQxuI2-n8E_Nq0u4TDUcpYq3e56T1Z-voL_kaS_rK5ADQlY-WfojYrYYBpxkZBAdhq_slnsEY2PkKmdFvmJvdk1NXnyCnAp4o-9U01NCypSLlJbpoujnzwrYTw4fW5XseOyhGfQvyD5bKBK_OEhvgyxc3-2EFq8Py4tCoktg2RxvFF5n_NwdOiLT5Z0RPRhmzOKfB-RYsL20Bm1XpqRlhygfUzvYcvrJ8T-8ZD10jzv3N9M1Yd4Dl45oF3zwOYAyKD7cvwLj3J74rFoyGtHeUCVjiyFPA8X0b9vmo51RP3W1MkFElApV_WJg6gCfTy8MKAlkMGjTw7taGVbF9l6cwgMldUgqLg4R7_Tk7oCk6RlkGxv4CbvXEg01pPEVMaeRiYmzE3vzvWF4TZxSQR2z5dBLMmTH4zN2yKjgVssr-OkTA_2Jb_W3mYM_GLU96R2zaDFh7hm_745-2TBgbHxhF75QZ1EOlOFZlwdyfBRkdMPLX0gfhrklC28oi8_YQ14Cb6zT-zGfIKUuTmIOvRt9Wuq6PvvzDzxjhCJogPUyRSFfm-kRGBHj_GEaL5FU52vsjM4nhi4Rb70K7g8U2qhdvPZ6mU7xGreH9H1QIyfrRLpa4Gqh17r7d6a42-wvWKKi_DfNIvUnxjFfWp-6_1fo4cs-hRHCXt_M9dXM28UPthJUCZjv2rPKGjf_lvwxZ2q1JszvzrfLt_VB_8pxNfIzRRU2p-OhByP7-fyYyGfOrlCdryEy2dx6iEdyGt4DSIA&opi=122715837
+              - img [ref=f196e14]
+          - img [ref=f196e17] [cursor=pointer]
+          - generic [ref=f196e28]:
+            - img [ref=f196e31]
+            - generic [ref=f196e34]:
+              - text: Ads by
+              - img [ref=f196e35]
+            - generic [ref=f196e38]:
+              - generic [ref=f196e41] [cursor=pointer]: Send feedback
+              - link [ref=f196e43] [cursor=pointer]:
+                - /url: https://adssettings.google.com/whythisad?source=display&reasons=AXhJPLJSzLAhbxd-nQrJQnP222hAcmrfSGOC5qTcM4oq2IWIM_MnVPvHO-nY9piG2A-6C5HdqHCcgL9MkZCbM_qjfb8rUF1gS7W2C-itg9cRtz7ltfj7N9NVou5JXtsUKajhFZB6kcTf09oRWbhQG2hZ0mVir3duBPOAIK50UQcqTJT0V791tRwIm_O-1wp77TiLkmGtX2gO5KWx4pE6qOiyr3xFSAL2aY9usEq5tF49N299HtSLKLl_R6CBTLdcG5sbDoWQYJH7XD5MidJaYwo07eJu4ceL4Be_xT1SJgkJa89_HR5_HOfEh4RAAY6xJUMFoHoIVKNnxzGIg3LuP-VYmtKGngSeLEhEf3kNS2Bq4u1EAASiQfVHEDuqPCmnBH-Pcryppxy2HuVcPJdfObolnet_GwWFjTcGaWfLe6dz9wN8yyqxctVa6fLtGiviCqGw8QsEdaSGUuca2X3DnYqbMXUzMrpWLlIy6OOArAdpAbEfyY51TR4cQ5oDIQW5a4ri1hyWObemxtvKI8lOKxCr-9yKUddmNGrY6eAXWh9IFXYXb29YkAtIL7yxqq-Q8eXCMmruU7dS7216IkVKFskcD3LwufdJQMkNHEo5CWFtgs4o_UOPSVULzgl-xtm8emIOOVy4OwWM-vYUzIV3vAIcnDdeqy8Jn6ZchX4lfFPH7FXupHW66bW5YxEEBA2iZE5fWloswyVGZfA4zuFr6vNzhcg5whJf6vnF1aFkgtipFJrTQVCvkgM2kb4kURWsMi5vZvmDMX6ApATtMtx6yNehsVRcabffu7DO3VdUtR590r-8pc4JpQ8Y0Uy-0Q6eBL0l0iJyL-IO8QfYiOF980-YDairz329GEQyubhX4lWYi44FvgZrTXRgBgYav92m-EFZUS9v7XmW6XEAys-RHrMC32VLXgbJRY7o5EAoQTEJmO5Dt6434yVCN5taYIUGtU5DhJnVbcE3XHVWDXjXLTFhvyvAnlWZ_iNk4mRrSQXTqZLpbRkZufhQeZYhbSs0_mv6GFqDNf7W8u5_JNPnkImJm-RP_iRowqQVjyJc5IufA-bEgx_25bP6j5lMhQK2TTnp14NdDUCRtb2ozf8jK-SKikS1k5G28YZbu4Uxf5nR0dh8_j1KN2gnzy2oYhlXxy-UG3O2y8Jbrfjh078Kz18kc5pZPVdoiZxyMBV-3uaK-3o1zQ7GRmCvCrw31J1U9K3flGZndL9AlcYdsVtwn_D6b-keahZwH7nMSAGDAcmnTn-TUai-3-UOXzc7qkfBv8DEfrY_OA6lkbHjgAIlssEvOR89Z5MkuBQ7ijSOyL4X9xUmZX507xJivwFqGWR5h8IxhFwnHkyk754D4WMiFiK-IFzRhj1rPo_9xGma_MXlryix_aKNxZr7dVTbryKSBRBzyO5Gmt6qSOGUVRlRpArW9KQa5HCfAqkcslyBsLbcpbkFpiPFS3YoNRhmB6a59f_qtw1bp0MEE3m5npR19k4WkLBGFXczI492mQHXbaMCGyNKjY2PBuF8logJSUOMtJhnRjaLiThHmyk4CTmf89R0GzeN8pbCv0O9g_83qnlhoIYuqagbRAeLca6GU-XYmHVgMsXvQOer__aAx5wGN7fQs2V5WT36ICGZf8DjOWsT-h6II1JmIO6j-sHoY5NTm-tgPc4rBdK3XppsbjTnFe8jNfnosQxuI2-n8E_Nq0u4TDUcpYq3e56T1Z-voL_kaS_rK5ADQlY-WfojYrYYBpxkZBAdhq_slnsEY2PkKmdFvmJvdk1NXnyCnAp4o-9U01NCypSLlJbpoujnzwrYTw4fW5XseOyhGfQvyD5bKBK_OEhvgyxc3-2EFq8Py4tCoktg2RxvFF5n_NwdOiLT5Z0RPRhmzOKfB-RYsL20Bm1XpqRlhygfUzvYcvrJ8T-8ZD10jzv3N9M1Yd4Dl45oF3zwOYAyKD7cvwLj3J74rFoyGtHeUCVjiyFPA8X0b9vmo51RP3W1MkFElApV_WJg6gCfTy8MKAlkMGjTw7taGVbF9l6cwgMldUgqLg4R7_Tk7oCk6RlkGxv4CbvXEg01pPEVMaeRiYmzE3vzvWF4TZxSQR2z5dBLMmTH4zN2yKjgVssr-OkTA_2Jb_W3mYM_GLU96R2zaDFh7hm_745-2TBgbHxhF75QZ1EOlOFZlwdyfBRkdMPLX0gfhrklC28oi8_YQ14Cb6zT-zGfIKUuTmIOvRt9Wuq6PvvzDzxjhCJogPUyRSFfm-kRGBHj_GEaL5FU52vsjM4nhi4Rb70K7g8U2qhdvPZ6mU7xGreH9H1QIyfrRLpa4Gqh17r7d6a42-wvWKKi_DfNIvUnxjFfWp-6_1fo4cs-hRHCXt_M9dXM28UPthJUCZjv2rPKGjf_lvwxZ2q1JszvzrfLt_VB_8pxNfIzRRU2p-OhByP7-fyYyGfOrlCdryEy2dx6iEdyGt4DSIA&opi=122715837
+                - generic [ref=f196e44]:
+                  - text: Why this ad?
+                  - img [ref=f196e45]
+          - generic [ref=f196e47]:
+            - generic [ref=f196e50] [cursor=pointer]: Ad was inappropriate
+            - generic [ref=f196e53] [cursor=pointer]: Seen this ad multiple times
+            - generic [ref=f196e56] [cursor=pointer]: Not interested in this ad
+            - generic [ref=f196e59] [cursor=pointer]: Ad covered content
+          - generic [ref=f196e65]: Thanks. Feedback improves Google ads
+          - generic [ref=f196e71]:
+            - text: Ad closed by
+            - img [ref=f196e72]
+      - generic [ref=e12] [cursor=pointer]:
+        - generic: Report Ad
+        - img [ref=e13]
+    - generic [ref=e16]:
+      - navigation "Quick links" [ref=e18]:
+        - list [ref=e19]:
+          - listitem [ref=e20]:
+            - link "Subscribe" [ref=e21] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/subscribe
+          - listitem [ref=e22]:
+            - link "Sustainability" [ref=e23] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/feature/sustainability
+          - listitem [ref=e24]:
+            - link "Good Food Shows" [ref=e25] [cursor=pointer]:
+              - /url: https://www.goodfoodshow.com/summer/?utm_source=bbcgoodfood.com&utm_medium=referral&utm_campaign=eyebrowbanner
+          - listitem [ref=e26]:
+            - link "GF x Gousto" [ref=e27] [cursor=pointer]:
+              - /url: https://cook.gousto.co.uk/goodfood/?utm_source=goodfood&utm_medium=email&utm_campaign=goodfood&?promo_code=GOODFOOD50
+          - listitem [ref=e28]:
+            - link "Download our app" [ref=e29] [cursor=pointer]:
+              - /url: https://immediate.onelink.me/OQap?af_xp=custom&pid=website&c=homepage_eyebrow&is_mar26_chetnamakan_retargeting=true&af_reengagement_window=30d&af_dp=bbcgoodfood%3A%2F%2F
+          - listitem [ref=e30]:
+            - link "GF x Laithwaites Wine" [ref=e31] [cursor=pointer]:
+              - /url: https://www.laithwaites.co.uk/partnerships/goodfood?cid=PRT/8715001/goodfood/GFEYENAV&/partner&/20251015&/LW&utm_medium=PRT&utm_source=gf&utm_campaign=GFEYENAV
+      - navigation "Account" [ref=e34]:
+        - list [ref=e35]:
+          - listitem [ref=e36]:
+            - img [ref=e38]
+          - listitem [ref=e40]:
+            - link "Sign in" [ref=e41] [cursor=pointer]:
+              - /url: /api/auth/login
+          - listitem [ref=e42]:
+            - link "Register" [ref=e43] [cursor=pointer]:
+              - /url: /api/auth/signup
+    - link "Good Food logo in black" [ref=e50] [cursor=pointer]:
+      - /url: https://www.bbcgoodfood.com
+      - img "Good Food logo in black" [ref=e52]
+    - navigation "Main" [ref=e54]:
+      - generic [ref=e55]:
+        - menubar [ref=e56]:
+          - menuitem "Recipes" [ref=e57] [cursor=pointer]:
+            - generic [ref=e58]: Recipes
+            - img [ref=e60]
+          - menuitem "Health" [ref=e62] [cursor=pointer]:
+            - generic [ref=e63]: Health
+            - img [ref=e65]
+          - menuitem "What to buy" [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]: What to buy
+            - img [ref=e70]
+          - menuitem "Budget" [ref=e72] [cursor=pointer]:
+            - generic [ref=e73]: Budget
+            - img [ref=e75]
+          - menuitem "Baking" [ref=e77] [cursor=pointer]:
+            - generic [ref=e78]: Baking
+          - menuitem "Subscribe" [ref=e79] [cursor=pointer]:
+            - generic [ref=e80]: Subscribe
+        - search [ref=e82]:
+          - generic [ref=e83]:
+            - generic [ref=e84]: Search
+            - generic [ref=e86]:
+              - img [ref=e89]
+              - textbox "Search" [ref=e91]:
+                - /placeholder: Search recipes...
+    - main [ref=e93]:
+      - generic [ref=e94]:
+        - navigation "Breadcrumb" [ref=e95]:
+          - list [ref=e96]:
+            - listitem [ref=e97]:
+              - link "Home" [ref=e98] [cursor=pointer]:
+                - /url: https://www.bbcgoodfood.com:443
+            - listitem [ref=e99]:
+              - img [ref=e101]
+              - link "Recipes" [ref=e103] [cursor=pointer]:
+                - /url: https://www.bbcgoodfood.com/recipes
+            - listitem [ref=e104]:
+              - img [ref=e106]
+              - generic [ref=e108]: Banoffee pie
+        - generic [ref=e110]:
+          - img "Banoffee pie" [ref=e117]
+          - banner [ref=e118]:
+            - heading "Banoffee pie" [level=1] [ref=e120]
+            - list [ref=e123]:
+              - listitem [ref=e124]:
+                - link "Miriam Nice" [ref=e125] [cursor=pointer]:
+                  - /url: /author/miriamnice
+            - generic [ref=e127]:
+              - button "Save recipe" [ref=e128] [cursor=pointer]:
+                - generic [ref=e130]:
+                  - img [ref=e132]
+                  - generic [ref=e134]: Save recipe
+              - button "Manage Collections":
+                - img [ref=e137] [cursor=pointer]
+            - generic [ref=e139]:
+              - generic [ref=e140]:
+                - strong [ref=e142]: Serves 8 - 10
+                - strong [ref=e144]: Easy
+              - generic [ref=e145]:
+                - generic [ref=e146]:
+                  - text: "Prep:"
+                  - strong [ref=e147]:
+                    - time [ref=e149]: 30 mins
+                - generic [ref=e150]:
+                  - text: "Cook:"
+                  - strong [ref=e151]:
+                    - generic [ref=e152]:
+                      - time [ref=e153]: 30 mins
+                      - text: "-"
+                      - time [ref=e154]: 35 mins
+            - generic [ref=e157]:
+              - link "rating" [ref=e158] [cursor=pointer]:
+                - /url: "#rating"
+                - generic "rating" [ref=e160]:
+                  - generic [ref=e161]:
+                    - img [ref=e163]
+                    - img [ref=e166]
+                    - img [ref=e169]
+                    - img [ref=e172]
+                    - img [ref=e175]
+                  - generic [ref=e177]: A star rating of 4.8 out of 5.
+                  - generic [ref=e178]: 16 ratings
+                  - generic [ref=e179]: Rate
+              - link "4 comments" [ref=e180] [cursor=pointer]:
+                - /url: "#commentsFeed"
+            - paragraph [ref=e185]: An easy family favourite with buttery pastry and sweet dulce de leche. We recommend a generous dollop of cream to serve
+            - generic [ref=e186]:
+              - button "Print" [ref=e187] [cursor=pointer]:
+                - generic [ref=e188]:
+                  - img [ref=e190]
+                  - text: Print
+              - link "Try our app" [ref=e192] [cursor=pointer]:
+                - /url: https://immediate.onelink.me/OQap?af_xp=custom&pid=website&c=guide_link_may25_variant2&is_retargeting=true&af_reengagement_window=30d&af_dp=bbcgoodfood%3A%2F%2F
+                - img [ref=e193]
+                - text: Try our app
+              - paragraph
+        - main [ref=e194]:
+          - link "Skip to ingredients":
+            - /url: "#ingredients-list"
+          - generic [ref=e195]:
+            - generic [ref=e197]:
+              - button "Alternatives" [ref=e198] [cursor=pointer]:
+                - generic [ref=e199]: Alternatives
+              - button "Complete the dish" [ref=e200] [cursor=pointer]:
+                - generic [ref=e201]: Complete the dish
+            - generic [ref=e206]:
+              - region [ref=e207]:
+                - paragraph [ref=e208]: Showing items 1 to 3 of 6
+              - generic [ref=e209]:
+                - button "previous item" [ref=e210] [cursor=pointer]:
+                  - generic [ref=e211]:
+                    - generic [ref=e212]: previous item
+                    - img [ref=e215]
+                    - img [ref=e219]
+                - generic [ref=e222]:
+                  - article [ref=e226]:
+                    - link [ref=e229] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                      - img [ref=e233]
+                    - generic [ref=e234]:
+                      - link [ref=e235] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                        - heading [level=6] [ref=e236]: Salted caramel & hazelnut banoffee pie
+                      - generic [ref=e238]:
+                        - generic [ref=e239]:
+                          - img [ref=e241]
+                          - img [ref=e244]
+                          - img [ref=e247]
+                          - img [ref=e250]
+                          - img [ref=e253]
+                        - generic [ref=e255]: A star rating of 4.2 out of 5.
+                        - generic [ref=e256]: 5 ratings
+                  - article [ref=e260]:
+                    - link [ref=e263] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie
+                      - img [ref=e267]
+                    - generic [ref=e268]:
+                      - link [ref=e269] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie
+                        - heading [level=6] [ref=e270]: No-fuss shepherd's pie
+                      - generic [ref=e272]:
+                        - generic [ref=e273]:
+                          - img [ref=e275]
+                          - img [ref=e278]
+                          - img [ref=e281]
+                          - img [ref=e284]
+                          - img [ref=e287]
+                        - generic [ref=e289]: A star rating of 4.8 out of 5.
+                        - generic [ref=e290]: 617 ratings
+                  - article [ref=e294]:
+                    - link [ref=e297] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/next-level-banoffee-pie
+                      - img [ref=e301]
+                    - generic [ref=e302]:
+                      - link [ref=e303] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/next-level-banoffee-pie
+                        - heading [level=6] [ref=e304]: Next level banoffee pie
+                      - generic [ref=e306]:
+                        - generic [ref=e307]:
+                          - img [ref=e309]
+                          - img [ref=e312]
+                          - img [ref=e315]
+                          - img [ref=e318]
+                          - img [ref=e321]
+                        - generic [ref=e323]: A star rating of 4 out of 5.
+                        - generic [ref=e324]: 7 ratings
+                  - article [ref=e328]:
+                    - link "View Banoffee pie pancakes. This is a premium piece of content available to subscribed users." [ref=e331] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/premium/banoffee-pie-pancakes
+                      - img "Rustic plate shows pancakes topped with banana and caramel" [ref=e335]
+                    - generic [ref=e336]:
+                      - link "App only|Banoffee pie pancakes . This is a premium piece of content available to subscribed users." [ref=e337] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/premium/banoffee-pie-pancakes
+                        - generic [ref=e339]:
+                          - img [ref=e342]
+                          - img [ref=e346]
+                        - heading "App only|Banoffee pie pancakes . This is a premium piece of content available to subscribed users." [level=6] [ref=e348]:
+                          - text: App only|Banoffee pie pancakes
+                          - generic [ref=e349]: . This is a premium piece of content available to subscribed users.
+                      - generic "rating" [ref=e351]:
+                        - generic [ref=e352]:
+                          - img [ref=e354]
+                          - img [ref=e357]
+                          - img [ref=e360]
+                          - img [ref=e363]
+                          - img [ref=e366]
+                        - generic [ref=e368]: A star rating of 4.6 out of 5.
+                        - generic [ref=e369]: 22 ratings
+                  - article [ref=e373]:
+                    - link "View Easy banoffee pie" [ref=e376] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+                      - img [ref=e379]
+                      - img "Banoffee pie" [ref=e384]
+                    - generic [ref=e385]:
+                      - link "Easy banoffee pie" [ref=e386] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+                        - heading "Easy banoffee pie" [level=6] [ref=e387]
+                      - generic "rating" [ref=e389]:
+                        - generic [ref=e390]:
+                          - img [ref=e392]
+                          - img [ref=e395]
+                          - img [ref=e398]
+                          - img [ref=e401]
+                          - img [ref=e404]
+                        - generic [ref=e406]: A star rating of 4 out of 5.
+                        - generic [ref=e407]: 91 ratings
+                  - article [ref=e411]:
+                    - link "View Cottage pie" [ref=e414] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/cottage-pie
+                      - img "Cottage pie in a rectangular dish with portion taken out" [ref=e418]
+                    - generic [ref=e419]:
+                      - link "Cottage pie" [ref=e420] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/cottage-pie
+                        - heading "Cottage pie" [level=6] [ref=e421]
+                      - generic "rating" [ref=e423]:
+                        - generic [ref=e424]:
+                          - img [ref=e426]
+                          - img [ref=e429]
+                          - img [ref=e432]
+                          - img [ref=e435]
+                          - img [ref=e438]
+                        - generic [ref=e440]: A star rating of 4.8 out of 5.
+                        - generic [ref=e441]: 1142 ratings
+                  - article [ref=e445]:
+                    - link [ref=e448] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                      - img [ref=e452]
+                    - generic [ref=e453]:
+                      - link [ref=e454] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                        - heading [level=6] [ref=e455]: Salted caramel & hazelnut banoffee pie
+                      - generic [ref=e457]:
+                        - generic [ref=e458]:
+                          - img [ref=e460]
+                          - img [ref=e463]
+                          - img [ref=e466]
+                          - img [ref=e469]
+                          - img [ref=e472]
+                        - generic [ref=e474]: A star rating of 4.2 out of 5.
+                        - generic [ref=e475]: 5 ratings
+                  - article [ref=e479]:
+                    - link [ref=e482] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie
+                      - img [ref=e486]
+                    - generic [ref=e487]:
+                      - link [ref=e488] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie
+                        - heading [level=6] [ref=e489]: No-fuss shepherd's pie
+                      - generic [ref=e491]:
+                        - generic [ref=e492]:
+                          - img [ref=e494]
+                          - img [ref=e497]
+                          - img [ref=e500]
+                          - img [ref=e503]
+                          - img [ref=e506]
+                        - generic [ref=e508]: A star rating of 4.8 out of 5.
+                        - generic [ref=e509]: 617 ratings
+                  - article [ref=e513]:
+                    - link [ref=e516] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/next-level-banoffee-pie
+                      - img [ref=e520]
+                    - generic [ref=e521]:
+                      - link [ref=e522] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/next-level-banoffee-pie
+                        - heading [level=6] [ref=e523]: Next level banoffee pie
+                      - generic [ref=e525]:
+                        - generic [ref=e526]:
+                          - img [ref=e528]
+                          - img [ref=e531]
+                          - img [ref=e534]
+                          - img [ref=e537]
+                          - img [ref=e540]
+                        - generic [ref=e542]: A star rating of 4 out of 5.
+                        - generic [ref=e543]: 7 ratings
+                  - article [ref=e547]:
+                    - link [ref=e550] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/premium/banoffee-pie-pancakes
+                      - img [ref=e554]
+                    - generic [ref=e555]:
+                      - link [ref=e556] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/premium/banoffee-pie-pancakes
+                        - generic [ref=e558]:
+                          - img [ref=e561]
+                          - img [ref=e565]
+                        - heading [level=6] [ref=e567]:
+                          - text: App only|Banoffee pie pancakes
+                          - generic [ref=e568]: . This is a premium piece of content available to subscribed users.
+                      - generic [ref=e570]:
+                        - generic [ref=e571]:
+                          - img [ref=e573]
+                          - img [ref=e576]
+                          - img [ref=e579]
+                          - img [ref=e582]
+                          - img [ref=e585]
+                        - generic [ref=e587]: A star rating of 4.6 out of 5.
+                        - generic [ref=e588]: 22 ratings
+                  - article [ref=e592]:
+                    - link [ref=e595] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+                      - img [ref=e598]
+                      - img [ref=e603]
+                    - generic [ref=e604]:
+                      - link [ref=e605] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+                        - heading [level=6] [ref=e606]: Easy banoffee pie
+                      - generic [ref=e608]:
+                        - generic [ref=e609]:
+                          - img [ref=e611]
+                          - img [ref=e614]
+                          - img [ref=e617]
+                          - img [ref=e620]
+                          - img [ref=e623]
+                        - generic [ref=e625]: A star rating of 4 out of 5.
+                        - generic [ref=e626]: 91 ratings
+                  - article [ref=e630]:
+                    - link [ref=e633] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/cottage-pie
+                      - img [ref=e637]
+                    - generic [ref=e638]:
+                      - link [ref=e639] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/cottage-pie
+                        - heading [level=6] [ref=e640]: Cottage pie
+                      - generic [ref=e642]:
+                        - generic [ref=e643]:
+                          - img [ref=e645]
+                          - img [ref=e648]
+                          - img [ref=e651]
+                          - img [ref=e654]
+                          - img [ref=e657]
+                        - generic [ref=e659]: A star rating of 4.8 out of 5.
+                        - generic [ref=e660]: 1142 ratings
+                  - article [ref=e664]:
+                    - link [ref=e667] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                      - img [ref=e671]
+                    - generic [ref=e672]:
+                      - link [ref=e673] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                        - heading [level=6] [ref=e674]: Salted caramel & hazelnut banoffee pie
+                      - generic [ref=e676]:
+                        - generic [ref=e677]:
+                          - img [ref=e679]
+                          - img [ref=e682]
+                          - img [ref=e685]
+                          - img [ref=e688]
+                          - img [ref=e691]
+                        - generic [ref=e693]: A star rating of 4.2 out of 5.
+                        - generic [ref=e694]: 5 ratings
+                  - article [ref=e698]:
+                    - link [ref=e701] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie
+                      - img [ref=e705]
+                    - generic [ref=e706]:
+                      - link [ref=e707] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie
+                        - heading [level=6] [ref=e708]: No-fuss shepherd's pie
+                      - generic [ref=e710]:
+                        - generic [ref=e711]:
+                          - img [ref=e713]
+                          - img [ref=e716]
+                          - img [ref=e719]
+                          - img [ref=e722]
+                          - img [ref=e725]
+                        - generic [ref=e727]: A star rating of 4.8 out of 5.
+                        - generic [ref=e728]: 617 ratings
+                  - article [ref=e732]:
+                    - link [ref=e735] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/next-level-banoffee-pie
+                      - img [ref=e739]
+                    - generic [ref=e740]:
+                      - link [ref=e741] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/next-level-banoffee-pie
+                        - heading [level=6] [ref=e742]: Next level banoffee pie
+                      - generic [ref=e744]:
+                        - generic [ref=e745]:
+                          - img [ref=e747]
+                          - img [ref=e750]
+                          - img [ref=e753]
+                          - img [ref=e756]
+                          - img [ref=e759]
+                        - generic [ref=e761]: A star rating of 4 out of 5.
+                        - generic [ref=e762]: 7 ratings
+                - button "next item" [ref=e763] [cursor=pointer]:
+                  - generic [ref=e764]:
+                    - generic [ref=e765]: next item
+                    - img [ref=e768]
+                    - img [ref=e772]
+                - navigation "pagination" [ref=e774]:
+                  - list [ref=e776]:
+                    - listitem [ref=e777]:
+                      - button "Page 1" [ref=e778] [cursor=pointer]:
+                        - generic [ref=e779]: Page 1
+                    - listitem [ref=e780]:
+                      - button "Page 2" [ref=e781] [cursor=pointer]:
+                        - generic [ref=e782]: Page 2
+          - generic [ref=e783]:
+            - generic [ref=e785]:
+              - generic [ref=e787]:
+                - generic [ref=e788]:
+                  - generic [ref=e789]:
+                    - generic [ref=e790]:
+                      - heading "Ingredients" [level=2] [ref=e791]:
+                        - button "Ingredients" [ref=e792] [cursor=pointer]
+                      - heading "Nutrition" [level=2] [ref=e793]:
+                        - button "Nutrition" [ref=e794] [cursor=pointer]
+                    - generic [ref=e797]:
+                      - list [ref=e799]:
+                        - listitem [ref=e800]:
+                          - text: "4"
+                          - link "bananas" [ref=e801] [cursor=pointer]:
+                            - /url: /glossary/banana-glossary
+                          - generic [ref=e802]: sliced
+                        - listitem [ref=e803]:
+                          - text: 394g
+                          - link "caramel" [ref=e804] [cursor=pointer]:
+                            - /url: /glossary/caramel-glossary
+                          - generic [ref=e805]: or dulce de leche
+                        - listitem [ref=e806]:
+                          - text: 300ml
+                          - link "double cream" [ref=e807] [cursor=pointer]:
+                            - /url: /glossary/cream-glossary
+                        - listitem [ref=e808]:
+                          - link "dark chocolate" [ref=e809] [cursor=pointer]:
+                            - /url: /glossary/dark-chocolate-glossary
+                          - generic [ref=e810]: (optional)
+                      - generic [ref=e811]:
+                        - heading "For the pastry" [level=3] [ref=e812]
+                        - list [ref=e813]:
+                          - listitem [ref=e814]:
+                            - text: 100g
+                            - link "butter" [ref=e815] [cursor=pointer]:
+                              - /url: /glossary/butter-glossary
+                            - generic [ref=e816]: chilled (plus extra for greasing)
+                          - listitem [ref=e817]:
+                            - text: 200g
+                            - link "plain flour" [ref=e818] [cursor=pointer]:
+                              - /url: /glossary/flour-glossary
+                          - listitem [ref=e819]:
+                            - text: "1"
+                            - link "medium egg" [ref=e820] [cursor=pointer]:
+                              - /url: /glossary/egg-glossary
+                            - generic [ref=e821]: separated
+                          - listitem [ref=e822]:
+                            - text: 1 tbsp
+                            - link "golden caster sugar" [ref=e823] [cursor=pointer]:
+                              - /url: /glossary/sugar-glossary
+                      - generic [ref=e828]:
+                        - text: Keep the screen awake with cook mode on the
+                        - link "Good Food app." [ref=e829] [cursor=pointer]:
+                          - /url: https://immediate.onelink.me/OQap?af_xp=custom&pid=website&c=ingredients_CTA&is_retargeting=true&af_reengagement_window=30d&af_dp=bbcgoodfood%3A%2F%2F
+                  - generic [ref=e833]: Ad
+                  - generic [ref=e834]:
+                    - heading "Method" [level=2] [ref=e835]
+                    - list [ref=e836]:
+                      - listitem [ref=e837]:
+                        - heading "step 1" [level=3] [ref=e838]
+                        - paragraph [ref=e840]: Start by making the pastry case. Put the butter and flour in a food processor and pulse until it resembles fresh breadcrumbs. Add the yolk of the egg and the sugar and pulse again until mixed through then, add a tbsp at a time of very cold water pulsing the processor after each addition. Stop adding water as soon as the dough starts to come together as one piece.
+                      - listitem [ref=e841]:
+                        - heading "step 2" [level=3] [ref=e842]
+                        - paragraph [ref=e844]: Remove the dough from the processor and continue to bring together by kneading gently with your hands. Once you have a smooth ball of dough wrap it tightly in cling film and chill in the fridge for 30mins.
+                      - listitem [ref=e845]:
+                        - heading "step 3" [level=3] [ref=e846]
+                        - paragraph [ref=e848]: Heat oven to 190C/170C/gas 4 and grease a 23cm loose bottomed fluted tart tin. Roll out the chilled pastry on a lightly floured surface and use it to line the tin. Leave about half a cm of pastry proud of the edge of the tin - snipping it to length with kitchen scissors.
+                      - listitem [ref=e849]:
+                        - heading "step 4" [level=3] [ref=e850]
+                        - paragraph [ref=e852]: Line the base with a piece of baking parchment and weigh it down with baking beans or uncooked rice. Bake for 15 mins then remove the paper and beans and brush the pastry surface with beaten egg white. Return to the oven for a further 15-20 mins or until crisp, golden and cooked through. Leave to cool completely (can be done a day ahead).
+                      - listitem [ref=e853]:
+                        - heading "step 5" [level=3] [ref=e854]
+                        - paragraph [ref=e856]: Spread half of the caramel on the case of the pastry case and layer the sliced bananas on top. Cover with the rest of the caramel and place in the fridge.
+                      - listitem [ref=e857]:
+                        - heading "step 6" [level=3] [ref=e858]
+                        - paragraph [ref=e860]: Whip the cream until billowy thick and spoon it over the top of the tart. To serve finely grate over a 1-2 pieces of dark chocolate to garnish.
+                - generic [ref=e861]:
+                  - generic [ref=e864]:
+                    - img
+                  - iframe [ref=e868]:
+                    
+              - generic [ref=e871]:
+                - heading "Sponsored content" [level=2] [ref=e872]
+                - generic [ref=e875]:
+                  - heading "More Stories What is Outbrain?" [level=2] [ref=e876]:
+                    - generic [ref=e877]: More Stories
+                    - link "What is Outbrain?" [ref=e879] [cursor=pointer]:
+                      - /url: https://www.outbrain.com/what-is/default/en
+                  - generic [ref=e880]:
+                    - generic [ref=e883]:
+                      - heading [level=2]
+                      - generic [ref=e884]:
+                        - link "Sponsored The Surprising Household Item People Are Using for Hair Regrowth GrowHair" [ref=e886] [cursor=pointer]:
+                          - /url: "https://ontherighttrack1.com/view/jEH5b67AghQ93nBLbai5PWh6f5YujDsherhD06sZEp0?c=46354&pid=4443&tid={{ob_click_id}}&ob_publisher_id={{publisher_id}}&ob_section_id={{section_id}}&ob_ad_id=007ed4483c7889e284ee9e5ba22ea3db77&ob_campaign_id=00d99f1c381dad792b06b866d9469f18db&ob_doc_title=Better+than+a+hair+transplant%21+How+I+saved+my+hair+despite+genetics+and+age&ob_marketer_id={{aid}}&ob_cpc={{cpc}}&obOrigUrl=true"
+                          - generic [ref=e889]: Sponsored
+                          - generic [ref=e890]:
+                            - generic "The Surprising Household Item People Are Using for Hair Regrowth" [ref=e891]
+                            - generic [ref=e892]: GrowHair
+                        - 'link "Sponsored Choose your preferred gift: Samsonite 28” luggage set (worth S$740) or S$288 cashback. T&Cs apply. DBS Bank" [ref=e894] [cursor=pointer]':
+                          - /url: "https://ad.doubleclick.net/ddm/trackclk/N322602.2361102OUTBRAINSG/B34687013.440198473;dc_trk_aid=633900841;dc_trk_cid=249938753;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=%24{GDPR};gdpr_consent=%24{GDPR_CONSENT_755};ltd=;dc_tdv=1?obOrigUrl=true"
+                          - generic [ref=e897]: Sponsored
+                          - generic [ref=e898]:
+                            - 'generic "Choose your preferred gift: Samsonite 28” luggage set (worth S$740) or S$288 cashback. T&Cs apply." [ref=e899]'
+                            - generic [ref=e900]: DBS Bank
+                    - generic [ref=e903]:
+                      - heading [level=2]
+                      - generic [ref=e904]:
+                        - link "'Marry me' chicken Good Food" [ref=e906] [cursor=pointer]:
+                          - /url: http://www.bbcgoodfood.com/recipes/marry-me-chicken?obOrigUrl=true
+                          - generic [ref=e909]:
+                            - generic "'Marry me' chicken" [ref=e910]
+                            - generic [ref=e911]: Good Food
+                        - link "One-pot recipes Good Food" [ref=e913] [cursor=pointer]:
+                          - /url: http://www.bbcgoodfood.com/recipes/collection/one-pot-recipes?obOrigUrl=true
+                          - generic [ref=e916]:
+                            - generic "One-pot recipes" [ref=e917]
+                            - generic [ref=e918]: Good Food
+                    - generic [ref=e921]:
+                      - heading [level=2]
+                      - generic [ref=e922]:
+                        - link "Sponsored If You Have Thick Nails, Try This Routine After Your Shower FootHealth" [ref=e924] [cursor=pointer]:
+                          - /url: "https://trackedema.com/view/AFouMDsULpy8tVBV1n6KoqjsULpZvolY2Uan4GZC8GdLgLXs8?c=46320&pid=4443&tid={{ob_click_id}}&ob_publisher_id={{publisher_id}}&ob_section_id={{section_id}}&ob_ad_id=00e00c28895eeaaad0c0664342007b40d1&ob_campaign_id=006601d38589f94af0f2bd286b90eed227&ob_doc_title=A+5-Year+Struggle+With+Nail+Fungus+Ended+When+She+Tried+This&ob_marketer_id={{aid}}&ob_cpc={{cpc}}&obOrigUrl=true"
+                          - generic [ref=e927]: Sponsored
+                          - generic [ref=e928]:
+                            - generic "If You Have Thick Nails, Try This Routine After Your Shower" [ref=e929]
+                            - generic [ref=e930]: FootHealth
+                        - link "Sponsored Japanese Use This Trick Against Sleep Apnea (It’s Genius!) Health - News" [ref=e932] [cursor=pointer]:
+                          - /url: "https://new.new-tracking.top/cf/r/68204897a994cc00128152f0?ob_click_id={{ob_click_id}}&campaign_id=0054986782a5b2121a8fd02ee6fc4aa3f4&publisher_id={{publisher_id}}&publisher_name={{publisher_name}}&ad_id=00628bc4b58302be3c97c67edf189a736d&ad_title=Japanese+Use+This+Trick+Against+Sleep+Apnea+%28It%E2%80%99s+Genius%21%29&section_id={{section_id}}&section_name={{section_name}}&req_id=7392db716d677da3d4f00c4afcb2bb3d&promoted_link_id=00628bc4b58302be3c97c67edf189a736d&time_stamp=20260410035949&camp_name=TCPC-auto+-+9.4+excl+low+perf+crt%27s+-+SG-en+-+Derila+-+Apnea+-+top+working+pics%26top+HL%27s+%28CF%29+11.3+-+MAX+-+Desktop+-+Alex+-+Scale&obOrigUrl=true"
+                          - generic [ref=e935]: Sponsored
+                          - generic [ref=e936]:
+                            - generic "Japanese Use This Trick Against Sleep Apnea (It’s Genius!)" [ref=e937]
+                            - generic [ref=e938]: Health - News
+                    - generic [ref=e941]:
+                      - heading [level=2]
+                      - generic [ref=e942]:
+                        - generic [ref=e943]:
+                          - link "Man Intervenes as Child Jumps on Seats – Watch the Outcome Sponsored Man Intervenes as Child Jumps on Seats – Watch the Outcome Man Handles Seat-Jumping Situation with Child and Parent – See the Approach House and Garden" [ref=e944] [cursor=pointer]:
+                            - /url: https://r1.outbrain.com/rp3/b1_outbrainrtb/71134316/203396294/3f7d3d4c-34b3-11f1-ad8d-e514a000673e/7J67NFAMJWPQYU7ZUZMZKDLKXJWWDENHLMZJYPTCAAK57QFVTYA6X7OOSHXPKRBZZQ66JCIGLM4KYD22CEBJIDLVJ2BUYBB5QIYQL4XJ5DWR5JKWP44CQDXFCPHS6PL7J6SEVK55QPTNTOT55SF4GRQJQ2T5EKVL74YRIUDUQFPDU3NYOVQUFHDHZ2SYOQ7HMHV7GELDHJONFOLEPXTCWQUR5XW46HVEJGBKEFTGESBY7V6O6MF6EIRPI2SQSXXVGXHELBTXJIKAS7YKUIQL6LZ5ZOOKMCB7YDJT574ZXUW2YZD6TVS44BIZZS6ZZMWPJRSZZOIW2NT3D5TOJMT3C4NX3T7PZAGT35UW5JFNCGSPA4NLZOQNJMZMPI2VUA36W3WCWVL7LQHOHGDNUDM2MBQSJE3IROSUW7RMT6LI4PXPSTEBSAZYJFYXMCUZX7V54D77IKZUHQM5OFVIJBA55ATKIWTVFM52PPANUQNJ22AT3VAR5ULREJZPZAOVB4HPZP3OL42X77W5QGLCR6MMPJLBLQ3T3I4BPGMKGZH7Z2MMF3IL7J5KESAFFXRG3XPZOEHSOVYYY3Z7YCAZMWD73LZBQREUQ5SLU7G5OE43XLHJQPJGZ2IK6MJKVVR6WRQUXXLTUH5Y27ZN3SCAEDM2ZBVKHQEGZW7RNAJUOD7TVKK46X37Z4EXINXT6BFL5M2UHK3YOQQEPIO4K6T5D6ZCCCIOCC7JCEJRAT2YMGMLVIXQ3NCMNCFM72SS3VMJMDRBOHNGXLQ34UBGX3N7NRUQIIE6CHQZUWXPED6V6X5QHJJGML3KSYEIFZCACLW435CQXROIQK35HBXUJNIRYPA4ZERZVJVMROO3XL42YGL5BIDJX7WW5A6ECXARYO4UOQ7G3NKDWDUTEAOBXTPUXVYERAERW5TOKPHOL35DIR5JQOLKK7AQVHJO43TDL5KKLKKIRX54A7P33DNAHHL6RLGDXGEGSFOMHKJ66XOKVWU6MCJBUT4AR6LAIKB2G5TZL4RIP55EZFLSOTMYVQAYV662FGNZ3B4TIWXJFTMJVMWPILVHRVAKFULZBQ7HVOLN4TB64FCY76GRIKYIYY5F7ST3WI636NLWSJXO6FYZXS5ICBX5LTVQNLVOS7YRCT7G4HKDPQBXCKJIE6IN4XF2HU5N5BIGEBSJXECLXCYUOBPR5OTRPSZMAMJ7SLGM7KR2XRGTQT7ZUNQXUDHB4HVUOEK556HCFVD4ZYVBMC4XUCF6BDQE67WCIUEZ46UHCX4LMOMW3TXINX4QZFKXXNZGSDCK7GBRZERIYUA7C62XFHX4MRW7XWGLNXSAJS7RLTVPMDEJLKTVLHRBTELT3U2JXT7OA5UUBYB4S4CTXE7HYHBRWEVFT2GMRXZBVAZBHLU2XJ3335DWQRSP3TOFIQP36BQYKHZJDDQCW625LYA3SJHLJFO4LEDDFIWRTBLFA7BYBRMGN7GVG2ZXJKOVPMNT62GHNJOPV6ALHC546XWKPRVY2MRBCX6X7YRJLF4VNUJBDKXZQFEYZAEWD255TIBL2OMZT4CFNQ53MCVKYQ4E7OOYWLAZVMTXVLHZLHZO3OXI3JKBYZERSV6H4MVTDAMF2WZ66X5Z4H5JPDNXTYNQHAO7IZIWUXLTJZIL2UK7KDNICGNB2NW7XJPU6K3RRCZJ4NVFRVOAC7E3NDZF7NDOKDSUSJY75YUPJH6LTM7W7DUJ64BR4NHZB5IK3ZOBJ7JNXWJRD6DFPHUF7BZTSDGJG7FIFHCFEYUAW6T2LSAJ7Q7WI4XJSICXHG6YQAVG6VRCT7SEGB53CLIKV5AECOK7R42WKDSFZ37MJNDLR3AF5XJJIZINJOPEQF6OLXIBAD6DCNMMUCM3MH3NXZSDDSGCWEVDXN5JP6IV2QZE4XTNGVJ3QCV2ZC2VIY3SEQMLPMIMXPUJYHI2W3BO4ENH6X4KMNGBJYYV6LR3DRZPCVZC35BRNZA6/?cnsnt=CQicmcAQicmcAAGABCENCYFsAP_gAEPAACQwLTwTYAFAAaABAACoAGQAOAAggBaAFwAMgAaQA8AD0AIoASYAmACbAFAAUgAqgBbAC-AGEANoAbwA8AB-AEBAIIAhABGACOgEoASoApABcADSAHGAO4AeIA_QCAAEDAIgARQAiwBGACRAEtAJ2AV8AtIBdQDFAGNAM4AaYA2gB6gD2gH8AQOAh0BGoCZAFrALhAXmAwwBiwDGQGSAMvAaaA4ABxYD_AIDgRcAjMBG8ClYFUALTgqnAHABcAO4AgABrwGLARvAqmAQEgLgAVAA4ACCAGQAaAA8ACYAFUAN4AfgBCACOAHcAP0AgABFACMAEiAMUAbQA9oCHQF5gMkHQGgAFgAVAA4ACAAF0AMgA0AB4AEwAKoAbwA_ACOAHcAP2AigCLAEYAJEAYoA2gB7QEOgJkAXmAyQBpoDixwAEAKBCAWAAsAFwAVQA3gB-AHcARQAkQBigDaAIdJQCgAFgAcAB4AEwAKoAjgDFAIdAXmAyQpAUAAWABUADgAIIAZABoADwAJgAVQA_ACOAH6ARYAjABIgDFAG0APaAh0BeYDJCgAIAKAAWy0AEAdw.ILTwUoAFAAaABAACoAGQAOAAggBaAFwAMgAaAA4gB4AHoARQAkwBMAE2AKAApABVAC2AF8AMIAbQA3gB4AD8AICAQQBCACMAEdAJQAlQBSAC4AGkAOMAdwA8QB-gEAAIGARAAigBFgCMAEiAJaATsAr4BaQC6gGKAMaAZwAz4BpgDXgG0APUAe0A_gCBwEOgI1ATIAtYBcIC8wGGAMWAYyAyQBl4DTQHAAOLAf4BAcCCgEXAIzARvApWBVACqYFpwAAA.f_wAAAAAAAAA&obOrigUrl=true
+                            - generic [ref=e945]:
+                              - generic "Man Intervenes as Child Jumps on Seats – Watch the Outcome" [ref=e947]
+                              - generic [ref=e948]: Sponsored
+                            - generic [ref=e949]:
+                              - generic "Man Intervenes as Child Jumps on Seats – Watch the Outcome" [ref=e950]
+                              - generic [ref=e951]: Man Handles Seat-Jumping Situation with Child and Parent – See the Approach
+                              - generic [ref=e952]: House and Garden
+                          - img [ref=e956]
+                        - link "Sponsored Side Sleepers Get Achy Shoulders, Few Know This \"Side Sleeper\" Trick Health Insights Magazine" [ref=e958] [cursor=pointer]:
+                          - /url: "https://tr.cheapconsumerdeals.com/?flux_f=7000001770997638944&flux_ts=2730519194948303368&hid=1105&brid=77&iid=4638&headline=Side+Sleepers+Get+Achy+Shoulders%2C+Few+Know+This+%22Side+Sleeper%22+Trick&section={{section_name}}&publisher={{publisher_name}}&section_id={{section_id}}&publisher_id={{publisher_id}}&banner_id=0055a6a9c93793b03e02ecfc251b09bf4f&obcid={{ob_click_id}}&campaign_id=002b602ee3845be6f4cdbcfb1364c13dcb&obOrigUrl=true"
+                          - generic [ref=e961]: Sponsored
+                          - generic [ref=e962]:
+                            - generic "Side Sleepers Get Achy Shoulders, Few Know This \"Side Sleeper\" Trick" [ref=e963]
+                            - generic [ref=e964]: Health Insights Magazine
+              - generic [ref=e966]:
+                - heading "Comments, questions and tips (4)" [level=2] [ref=e967]
+                - generic [ref=e971]:
+                  - heading "Rate this recipe" [level=3] [ref=e972]
+                  - group "What is your star rating out of 5?" [ref=e973]:
+                    - generic [ref=e974]: What is your star rating out of 5?
+                    - generic [ref=e975] [cursor=pointer]:
+                      - generic [ref=e976]: 1 star out of 5
+                      - radio "1 star out of 5" [ref=e977]
+                      - img [ref=e979]
+                    - generic [ref=e981] [cursor=pointer]:
+                      - generic [ref=e982]: 2 stars out of 5
+                      - radio "2 stars out of 5" [ref=e983]
+                      - img [ref=e985]
+                    - generic [ref=e987] [cursor=pointer]:
+                      - generic [ref=e988]: 3 stars out of 5
+                      - radio "3 stars out of 5" [ref=e989]
+                      - img [ref=e991]
+                    - generic [ref=e993] [cursor=pointer]:
+                      - generic [ref=e994]: 4 stars out of 5
+                      - radio "4 stars out of 5" [ref=e995]
+                      - img [ref=e997]
+                    - generic [ref=e999] [cursor=pointer]:
+                      - generic [ref=e1000]: 5 stars out of 5
+                      - radio "5 stars out of 5" [ref=e1001]
+                      - img [ref=e1003]
+                - generic [ref=e1008]:
+                  - heading "Choose the type of message you'd like to post" [level=3] [ref=e1009]
+                  - group "Choose the type of message you'd like to post" [ref=e1010]:
+                    - generic [ref=e1011]: Choose the type of message you'd like to post
+                    - generic [ref=e1012] [cursor=pointer]:
+                      - radio "Comment" [ref=e1013]
+                      - generic [ref=e1014]:
+                        - img [ref=e1016]
+                        - generic [ref=e1018]: Comment
+                    - generic [ref=e1019] [cursor=pointer]:
+                      - radio "Question" [ref=e1020]
+                      - generic [ref=e1021]:
+                        - img [ref=e1023]
+                        - generic [ref=e1025]: Question
+                    - generic [ref=e1026] [cursor=pointer]:
+                      - radio "Tip" [ref=e1027]
+                      - generic [ref=e1028]:
+                        - img [ref=e1030]
+                        - generic [ref=e1032]: Tip
+                - generic [ref=e1033]:
+                  - heading "Overall rating" [level=3] [ref=e1034]
+                  - generic "rating" [ref=e1036]:
+                    - generic [ref=e1037]:
+                      - img [ref=e1039]
+                      - img [ref=e1042]
+                      - img [ref=e1045]
+                      - img [ref=e1048]
+                      - img [ref=e1051]
+                    - generic [ref=e1053]: A star rating of 4.8 out of 5.
+                    - generic [ref=e1054]: 16 ratings
+                - article [ref=e1055]:
+                  - generic [ref=e1056]:
+                    - generic [ref=e1057]:
+                      - img [ref=e1060]
+                      - generic [ref=e1062]:
+                        - heading "gavkatekemmett" [level=4] [ref=e1063]
+                        - time [ref=e1064]: 1 year ago
+                    - generic [ref=e1065]: question
+                  - paragraph [ref=e1067]: I've got a can of light condensed milk in the cupboard, can I make caramel with this?
+                  - button "Reply" [ref=e1069] [cursor=pointer]:
+                    - generic [ref=e1070]: Reply
+                - article [ref=e1071]:
+                  - generic [ref=e1072]:
+                    - generic [ref=e1073]:
+                      - img [ref=e1076]
+                      - generic [ref=e1078]:
+                        - heading "Mandytownend100" [level=4] [ref=e1079]
+                        - time [ref=e1080]: 2 years ago
+                    - generic [ref=e1081]: question
+                  - paragraph [ref=e1083]: Does anyone know whether this can be made ahead and freezed? If so, at which step would you freeze it at? Thanks.
+                  - button "Reply" [ref=e1085] [cursor=pointer]:
+                    - generic [ref=e1086]: Reply
+                  - article [ref=e1087]:
+                    - generic [ref=e1089]:
+                      - img "goodfoodteam avatar" [ref=e1094]
+                      - generic [ref=e1095]:
+                        - heading "goodfoodteam" [level=5] [ref=e1096]
+                        - time [ref=e1097]: 2 years ago
+                    - paragraph [ref=e1099]: Hi, you can freeze the pastry case but not once filled. We hope this helps. Best wishes, BBC Good Food Team.
+                - article [ref=e1101]:
+                  - generic [ref=e1102]:
+                    - generic [ref=e1103]:
+                      - img [ref=e1106]
+                      - generic [ref=e1108]:
+                        - heading "honorvine" [level=4] [ref=e1109]
+                        - time [ref=e1110]: 3 years ago
+                    - generic [ref=e1111]: question
+                  - paragraph [ref=e1113]: hi can you make this and leave in the fridge over night?
+                  - button "Reply" [ref=e1115] [cursor=pointer]:
+                    - generic [ref=e1116]: Reply
+                  - article [ref=e1117]:
+                    - generic [ref=e1119]:
+                      - img "goodfoodteam avatar" [ref=e1124]
+                      - generic [ref=e1125]:
+                        - heading "goodfoodteam" [level=5] [ref=e1126]
+                        - time [ref=e1127]: 3 years ago
+                    - paragraph [ref=e1129]: Hi, it's best served freshly made but it will be fine kept in the fridge overnight. If possible, top with the whipped cream on the day you're serving. We hope this helps. Best wishes, BBC Good Food Team.
+                - article [ref=e1131]:
+                  - generic [ref=e1133]:
+                    - img [ref=e1136]
+                    - generic [ref=e1138]:
+                      - heading "goodEmfood" [level=4] [ref=e1139]
+                      - time [ref=e1140]: 8 years ago
+                  - generic "rating" [ref=e1142]:
+                    - generic [ref=e1143]:
+                      - img [ref=e1145]
+                      - img [ref=e1148]
+                      - img [ref=e1151]
+                      - img [ref=e1154]
+                      - img [ref=e1157]
+                    - generic [ref=e1159]: A star rating of 5 out of 5.
+                  - paragraph [ref=e1161]: Instead of pastry, couldn't you put it in a tin with a crumbled biscuit base? If you are s bit short on time this would be the easiest option. Happy baking!
+                  - button "Reply" [ref=e1163] [cursor=pointer]:
+                    - generic [ref=e1164]: Reply
+                  - article [ref=e1165]:
+                    - generic [ref=e1167]:
+                      - img [ref=e1170]
+                      - generic [ref=e1172]:
+                        - heading "HarryBo75" [level=5] [ref=e1173]
+                        - time [ref=e1174]: 5 years ago
+                    - generic [ref=e1175]:
+                      - paragraph [ref=e1176]: I'd go for a buttery biscuit base myself.
+                      - paragraph [ref=e1177]: Cheers
+                      - paragraph [ref=e1178]: Gregg
+            - generic [ref=e1181]:
+              - generic [ref=e1184]:
+                - generic [ref=e1186]: Ad
+                - iframe [ref=e1189]:
+                  - generic [ref=f197e3]:
+                    - link [ref=f197e5] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/audience-network/?reporterProfileUrn=urn:li:fs_miniProfile:AFcAAFPF_CUBRa9jdpK7f441uRUtXLI_10hu1-4&entityUrn=urn:li:sponsoredCreative:1364395776&contentSource=ADS_LAN
+                      - img [ref=f197e6]
+                    - generic [ref=f197e9]:
+                      - generic [ref=f197e10]:
+                        - list [ref=f197e11]:
+                          - listitem [ref=f197e12]:
+                            - img "Get support for workforce transformation" [ref=f197e13]
+                          - listitem [ref=f197e14]:
+                            - img "Get support for workforce transformation" [ref=f197e15]
+                          - listitem [ref=f197e16]:
+                            - img "Get support for workforce transformation" [ref=f197e17]
+                          - listitem [ref=f197e18]:
+                            - img "Get support for workforce transformation" [ref=f197e19]
+                          - listitem [ref=f197e20]:
+                            - img "Get support for workforce transformation" [ref=f197e21]
+                        - generic:
+                          - button [ref=f197e22] [cursor=pointer]:
+                            - img [ref=f197e24]
+                          - button [ref=f197e27] [cursor=pointer]:
+                            - img [ref=f197e29]
+                      - generic [ref=f197e32]: Get support for workforce transformation
+                      - generic [ref=f197e33]:
+                        - img "Workforce Singapore" [ref=f197e35]
+                        - generic [ref=f197e36]: Workforce Singapore
+              - generic [ref=e1195]: Ad
+              - generic [ref=e1197]:
+                - generic [ref=e1199]:
+                  - link "SM00175 Spring-1080x1080-sidebar" [ref=e1200] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/subscribe?utm_source=fabric&utm_medium=brandsite&utm_content=sidebar-widget&utm_campaign=326cspring-26
+                    - img "SM00175 Spring-1080x1080-sidebar" [ref=e1204]
+                  - generic [ref=e1205]:
+                    - link "Savour the season" [ref=e1206] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/subscribe?utm_source=fabric&utm_medium=brandsite&utm_content=sidebar-widget&utm_campaign=326cspring-26
+                      - heading "Savour the season" [level=2] [ref=e1207]
+                    - generic [ref=e1209]: Turn ordinary meals into something special with Good Food All Access for just £9.99 for 6 month.
+                    - button "Subscribe today" [ref=e1210] [cursor=pointer]:
+                      - generic [ref=e1211]: Subscribe today
+                - generic [ref=e1213]:
+                  - heading "Related guides" [level=4] [ref=e1214]
+                  - generic [ref=e1215]:
+                    - article [ref=e1217]:
+                      - link "View Banoffee pie pancakes. This is a premium piece of content available to subscribed users." [ref=e1220] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/premium/banoffee-pie-pancakes
+                        - img "Rustic plate shows pancakes topped with banana and caramel" [ref=e1224]
+                      - generic [ref=e1225]:
+                        - link "App only|Banoffee pie pancakes . This is a premium piece of content available to subscribed users." [ref=e1226] [cursor=pointer]:
+                          - /url: https://www.bbcgoodfood.com/premium/banoffee-pie-pancakes
+                          - generic [ref=e1228]:
+                            - img [ref=e1231]
+                            - img [ref=e1235]
+                          - heading "App only|Banoffee pie pancakes . This is a premium piece of content available to subscribed users." [level=4] [ref=e1237]:
+                            - text: App only|Banoffee pie pancakes
+                            - generic [ref=e1238]: . This is a premium piece of content available to subscribed users.
+                        - generic "rating" [ref=e1240]:
+                          - generic [ref=e1241]:
+                            - img [ref=e1243]
+                            - img [ref=e1246]
+                            - img [ref=e1249]
+                            - img [ref=e1252]
+                            - img [ref=e1255]
+                          - generic [ref=e1257]: A star rating of 4.6 out of 5.
+                          - generic [ref=e1258]: 22 ratings
+                    - article [ref=e1260]:
+                      - link "View Easy banoffee pie" [ref=e1263] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+                        - img [ref=e1266]
+                        - img "Banoffee pie" [ref=e1271]
+                      - generic [ref=e1272]:
+                        - link "Easy banoffee pie" [ref=e1273] [cursor=pointer]:
+                          - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+                          - heading "Easy banoffee pie" [level=4] [ref=e1274]
+                        - generic "rating" [ref=e1276]:
+                          - generic [ref=e1277]:
+                            - img [ref=e1279]
+                            - img [ref=e1282]
+                            - img [ref=e1285]
+                            - img [ref=e1288]
+                            - img [ref=e1291]
+                          - generic [ref=e1293]: A star rating of 4 out of 5.
+                          - generic [ref=e1294]: 91 ratings
+                    - article [ref=e1296]:
+                      - link "View Cottage pie" [ref=e1299] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/cottage-pie
+                        - img "Cottage pie in a rectangular dish with portion taken out" [ref=e1303]
+                      - generic [ref=e1304]:
+                        - link "Cottage pie" [ref=e1305] [cursor=pointer]:
+                          - /url: https://www.bbcgoodfood.com/recipes/cottage-pie
+                          - heading "Cottage pie" [level=4] [ref=e1306]
+                        - generic "rating" [ref=e1308]:
+                          - generic [ref=e1309]:
+                            - img [ref=e1311]
+                            - img [ref=e1314]
+                            - img [ref=e1317]
+                            - img [ref=e1320]
+                            - img [ref=e1323]
+                          - generic [ref=e1325]: A star rating of 4.8 out of 5.
+                          - generic [ref=e1326]: 1142 ratings
+                    - article [ref=e1328]:
+                      - link "View Salted caramel & hazelnut banoffee pie" [ref=e1331] [cursor=pointer]:
+                        - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                        - img "Salted caramel & hazelnut banoffee pie" [ref=e1335]
+                      - generic [ref=e1336]:
+                        - link "Salted caramel & hazelnut banoffee pie" [ref=e1337] [cursor=pointer]:
+                          - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                          - heading "Salted caramel & hazelnut banoffee pie" [level=4] [ref=e1338]
+                        - generic "rating" [ref=e1340]:
+                          - generic [ref=e1341]:
+                            - img [ref=e1343]
+                            - img [ref=e1346]
+                            - img [ref=e1349]
+                            - img [ref=e1352]
+                            - img [ref=e1355]
+                          - generic [ref=e1357]: A star rating of 4.2 out of 5.
+                          - generic [ref=e1358]: 5 ratings
+              - generic [ref=e1362]:
+                - generic [ref=e1364]: Ad
+                - iframe [ref=e1367]:
+                  - generic [ref=f198e3]:
+                    - link [ref=f198e5] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/audience-network/?reporterProfileUrn=urn:li:fs_miniProfile:AFcAAFPF_CUBRa9jdpK7f441uRUtXLI_10hu1-4&entityUrn=urn:li:sponsoredCreative:1364395776&contentSource=ADS_LAN
+                      - img [ref=f198e6]
+                    - generic [ref=f198e9]:
+                      - generic [ref=f198e10]:
+                        - list [ref=f198e11]:
+                          - listitem [ref=f198e12]:
+                            - img "Get support for workforce transformation" [ref=f198e13]
+                          - listitem [ref=f198e14]:
+                            - img "Get support for workforce transformation" [ref=f198e15]
+                          - listitem [ref=f198e16]:
+                            - img "Get support for workforce transformation" [ref=f198e17]
+                          - listitem [ref=f198e18]:
+                            - img "Get support for workforce transformation" [ref=f198e19]
+                          - listitem [ref=f198e20]:
+                            - img "Get support for workforce transformation" [ref=f198e21]
+                        - generic:
+                          - button [ref=f198e22] [cursor=pointer]:
+                            - img [ref=f198e24]
+                          - button [ref=f198e27] [cursor=pointer]:
+                            - img [ref=f198e29]
+                      - generic [ref=f198e32]: Get support for workforce transformation
+                      - generic [ref=f198e33]:
+                        - img "Workforce Singapore" [ref=f198e35]
+                        - generic [ref=f198e36]: Workforce Singapore
+          - generic [ref=e1368]:
+            - generic [ref=e1370]:
+              - heading "You may also like" [level=4] [ref=e1371]
+              - generic [ref=e1372]:
+                - article [ref=e1374]:
+                  - link "View Banoffee pie pancakes. This is a premium piece of content available to subscribed users." [ref=e1377] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/premium/banoffee-pie-pancakes
+                    - generic [ref=e1380]:
+                      - generic [ref=e1381]: Premium
+                      - img [ref=e1385]
+                    - img "Rustic plate shows pancakes topped with banana and caramel" [ref=e1390]
+                  - generic [ref=e1391]:
+                    - link "App only|Banoffee pie pancakes . This is a premium piece of content available to subscribed users." [ref=e1392] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/premium/banoffee-pie-pancakes
+                      - heading "App only|Banoffee pie pancakes . This is a premium piece of content available to subscribed users." [level=4] [ref=e1393]:
+                        - text: App only|Banoffee pie pancakes
+                        - generic [ref=e1394]: . This is a premium piece of content available to subscribed users.
+                    - generic "rating" [ref=e1396]:
+                      - generic [ref=e1397]:
+                        - img [ref=e1399]
+                        - img [ref=e1402]
+                        - img [ref=e1405]
+                        - img [ref=e1408]
+                        - img [ref=e1411]
+                      - generic [ref=e1413]: A star rating of 4.6 out of 5.
+                      - generic [ref=e1414]: 22 ratings
+                - article [ref=e1416]:
+                  - link "View Easy banoffee pie" [ref=e1419] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+                    - img [ref=e1422]
+                    - img "Banoffee pie" [ref=e1427]
+                  - generic [ref=e1428]:
+                    - link "Easy banoffee pie" [ref=e1429] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/easy-banoffee-pie
+                      - heading "Easy banoffee pie" [level=4] [ref=e1430]
+                    - generic "rating" [ref=e1432]:
+                      - generic [ref=e1433]:
+                        - img [ref=e1435]
+                        - img [ref=e1438]
+                        - img [ref=e1441]
+                        - img [ref=e1444]
+                        - img [ref=e1447]
+                      - generic [ref=e1449]: A star rating of 4 out of 5.
+                      - generic [ref=e1450]: 91 ratings
+                - article [ref=e1452]:
+                  - link "View Cottage pie" [ref=e1455] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/cottage-pie
+                    - img "Cottage pie in a rectangular dish with portion taken out" [ref=e1459]
+                  - generic [ref=e1460]:
+                    - link "Cottage pie" [ref=e1461] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/cottage-pie
+                      - heading "Cottage pie" [level=4] [ref=e1462]
+                    - generic "rating" [ref=e1464]:
+                      - generic [ref=e1465]:
+                        - img [ref=e1467]
+                        - img [ref=e1470]
+                        - img [ref=e1473]
+                        - img [ref=e1476]
+                        - img [ref=e1479]
+                      - generic [ref=e1481]: A star rating of 4.8 out of 5.
+                      - generic [ref=e1482]: 1142 ratings
+                - article [ref=e1484]:
+                  - link "View Salted caramel & hazelnut banoffee pie" [ref=e1487] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                    - img "Salted caramel & hazelnut banoffee pie" [ref=e1491]
+                  - generic [ref=e1492]:
+                    - link "Salted caramel & hazelnut banoffee pie" [ref=e1493] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/salted-caramel-hazelnut-banoffee-pie
+                      - heading "Salted caramel & hazelnut banoffee pie" [level=4] [ref=e1494]
+                    - generic "rating" [ref=e1496]:
+                      - generic [ref=e1497]:
+                        - img [ref=e1499]
+                        - img [ref=e1502]
+                        - img [ref=e1505]
+                        - img [ref=e1508]
+                        - img [ref=e1511]
+                      - generic [ref=e1513]: A star rating of 4.2 out of 5.
+                      - generic [ref=e1514]: 5 ratings
+                - article [ref=e1516]:
+                  - link "View No-fuss shepherd's pie" [ref=e1519] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie
+                    - img "Shepherd's pie with portion taken out and serving spoon" [ref=e1523]
+                  - generic [ref=e1524]:
+                    - link "No-fuss shepherd's pie" [ref=e1525] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/no-fuss-shepherds-pie
+                      - heading "No-fuss shepherd's pie" [level=4] [ref=e1526]
+                    - generic "rating" [ref=e1528]:
+                      - generic [ref=e1529]:
+                        - img [ref=e1531]
+                        - img [ref=e1534]
+                        - img [ref=e1537]
+                        - img [ref=e1540]
+                        - img [ref=e1543]
+                      - generic [ref=e1545]: A star rating of 4.8 out of 5.
+                      - generic [ref=e1546]: 617 ratings
+                - article [ref=e1548]:
+                  - link "View Next level banoffee pie" [ref=e1551] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/next-level-banoffee-pie
+                    - img "Banoffee pie served on a plate" [ref=e1555]
+                  - generic [ref=e1556]:
+                    - link "Next level banoffee pie" [ref=e1557] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/next-level-banoffee-pie
+                      - heading "Next level banoffee pie" [level=4] [ref=e1558]
+                    - generic "rating" [ref=e1560]:
+                      - generic [ref=e1561]:
+                        - img [ref=e1563]
+                        - img [ref=e1566]
+                        - img [ref=e1569]
+                        - img [ref=e1572]
+                        - img [ref=e1575]
+                      - generic [ref=e1577]: A star rating of 4 out of 5.
+                      - generic [ref=e1578]: 7 ratings
+                - article [ref=e1580]:
+                  - link "View Pumpkin pie" [ref=e1583] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/pumpkin-pie
+                    - img [ref=e1586]
+                    - img "A sweet pumpkin pie on a serving dish with one slice served on a plate" [ref=e1591]
+                  - generic [ref=e1592]:
+                    - link "Pumpkin pie" [ref=e1593] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/pumpkin-pie
+                      - heading "Pumpkin pie" [level=4] [ref=e1594]
+                    - generic "rating" [ref=e1596]:
+                      - generic [ref=e1597]:
+                        - img [ref=e1599]
+                        - img [ref=e1602]
+                        - img [ref=e1605]
+                        - img [ref=e1608]
+                        - img [ref=e1611]
+                      - generic [ref=e1613]: A star rating of 4.3 out of 5.
+                      - generic [ref=e1614]: 163 ratings
+                - article [ref=e1616]:
+                  - link "View Grown-up banoffee pie" [ref=e1619] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/grown-banoffee-pie
+                    - img "Grown-up banoffee pie" [ref=e1623]
+                  - generic [ref=e1624]:
+                    - link "Grown-up banoffee pie" [ref=e1625] [cursor=pointer]:
+                      - /url: https://www.bbcgoodfood.com/recipes/grown-banoffee-pie
+                      - heading "Grown-up banoffee pie" [level=4] [ref=e1626]
+                    - generic "rating" [ref=e1628]:
+                      - generic [ref=e1629]:
+                        - img [ref=e1631]
+                        - img [ref=e1634]
+                        - img [ref=e1637]
+                        - img [ref=e1640]
+                        - img [ref=e1643]
+                      - generic [ref=e1645]: A star rating of 4.3 out of 5.
+                      - generic [ref=e1646]: 13 ratings
+            - generic [ref=e1648]:
+              - heading "Sponsored content" [level=2] [ref=e1649]
+              - generic [ref=e1652]:
+                - heading "More Stories What is Outbrain?" [level=2] [ref=e1653]:
+                  - generic [ref=e1654]: More Stories
+                  - link "What is Outbrain?" [ref=e1656] [cursor=pointer]:
+                    - /url: https://www.outbrain.com/what-is/default/en
+                - generic [ref=e1657]:
+                  - generic [ref=e1660]:
+                    - heading [level=2]
+                    - generic [ref=e1661]:
+                      - link "Sponsored The Surprising Household Item People Are Using for Hair Regrowth GrowHair" [ref=e1663] [cursor=pointer]:
+                        - /url: "https://ontherighttrack1.com/view/jEH5b67AghQ93nBLbai5PWh6f5YujDsherhD06sZEp0?c=46354&pid=4443&tid={{ob_click_id}}&ob_publisher_id={{publisher_id}}&ob_section_id={{section_id}}&ob_ad_id=007ed4483c7889e284ee9e5ba22ea3db77&ob_campaign_id=00d99f1c381dad792b06b866d9469f18db&ob_doc_title=Better+than+a+hair+transplant%21+How+I+saved+my+hair+despite+genetics+and+age&ob_marketer_id={{aid}}&ob_cpc={{cpc}}&obOrigUrl=true"
+                        - generic [ref=e1666]: Sponsored
+                        - generic [ref=e1667]:
+                          - generic "The Surprising Household Item People Are Using for Hair Regrowth" [ref=e1668]
+                          - generic [ref=e1669]: GrowHair
+                      - link "Sponsored Earn Miles for Life with up to 2.2 miles per S$1 and choose your welcome gift. T&Cs apply. DBS Bank" [ref=e1671] [cursor=pointer]:
+                        - /url: "https://ad.doubleclick.net/ddm/trackclk/N322602.2361102OUTBRAINSG/B34687013.440433524;dc_trk_aid=633901153;dc_trk_cid=249959113;dc_lat=;dc_rdid=;tag_for_child_directed_treatment=;tfua=;gdpr=%24{GDPR};gdpr_consent=%24{GDPR_CONSENT_755};ltd=;dc_tdv=1?obOrigUrl=true"
+                        - generic [ref=e1674]: Sponsored
+                        - generic [ref=e1675]:
+                          - generic "Earn Miles for Life with up to 2.2 miles per S$1 and choose your welcome gift. T&Cs apply." [ref=e1676]
+                          - generic [ref=e1677]: DBS Bank
+                  - generic [ref=e1680]:
+                    - heading [level=2]
+                    - generic [ref=e1681]:
+                      - link "Sponsored If You Have Thick Nails, Try This Routine After Your Shower FootHealth" [ref=e1683] [cursor=pointer]:
+                        - /url: "https://trackedema.com/view/AFouMDsULpy8tVBV1n6KoqjsULpZvolY2Uan4GZC8GdLgLXs8?c=46320&pid=4443&tid={{ob_click_id}}&ob_publisher_id={{publisher_id}}&ob_section_id={{section_id}}&ob_ad_id=00e00c28895eeaaad0c0664342007b40d1&ob_campaign_id=006601d38589f94af0f2bd286b90eed227&ob_doc_title=A+5-Year+Struggle+With+Nail+Fungus+Ended+When+She+Tried+This&ob_marketer_id={{aid}}&ob_cpc={{cpc}}&obOrigUrl=true"
+                        - generic [ref=e1686]: Sponsored
+                        - generic [ref=e1687]:
+                          - generic "If You Have Thick Nails, Try This Routine After Your Shower" [ref=e1688]
+                          - generic [ref=e1689]: FootHealth
+                      - link "Sponsored Japanese Use This Trick Against Sleep Apnea (It’s Genius!) Health - News" [ref=e1691] [cursor=pointer]:
+                        - /url: "https://new.new-tracking.top/cf/r/68204897a994cc00128152f0?ob_click_id={{ob_click_id}}&campaign_id=0054986782a5b2121a8fd02ee6fc4aa3f4&publisher_id={{publisher_id}}&publisher_name={{publisher_name}}&ad_id=00f5ee315429f565cdfbd1fdace8bf94cd&ad_title=Japanese+Use+This+Trick+Against+Sleep+Apnea+%28It%E2%80%99s+Genius%21%29&section_id={{section_id}}&section_name={{section_name}}&req_id=b03dd1b2f12e7eb3f01d67f7ac9ef64a&promoted_link_id=00f5ee315429f565cdfbd1fdace8bf94cd&time_stamp=20260410035950&camp_name=TCPC-auto+-+9.4+excl+low+perf+crt%27s+-+SG-en+-+Derila+-+Apnea+-+top+working+pics%26top+HL%27s+%28CF%29+11.3+-+MAX+-+Desktop+-+Alex+-+Scale&obOrigUrl=true"
+                        - generic [ref=e1694]: Sponsored
+                        - generic [ref=e1695]:
+                          - generic "Japanese Use This Trick Against Sleep Apnea (It’s Genius!)" [ref=e1696]
+                          - generic [ref=e1697]: Health - News
+                  - generic [ref=e1700]:
+                    - heading [level=2]
+                    - generic [ref=e1701]:
+                      - link "Sponsored Tengah Garden Residences - Est. 1- to 4-Bedroom Discover Tengah Garden Residences, the First Mixed-Use Forest Town Private Condo. Find out why buyers are excited about the upcoming preview in April! tengahgardensavenuegls.com" [ref=e1703] [cursor=pointer]:
+                        - /url: "https://tengahgardensavenuegls.com/?utm_source=outbrain&utm_medium=cpc&utm_campaign=tengahgardenresidences01-mobiledesktop-conversions-full_audience&utm_term={{publisher_name}}_{{section_name}}&ob_click_id={{ob_click_id}}&obOrigUrl=true"
+                        - generic [ref=e1706]: Sponsored
+                        - generic [ref=e1707]:
+                          - generic "Tengah Garden Residences - Est. 1- to 4-Bedroom" [ref=e1708]
+                          - generic [ref=e1709]: Discover Tengah Garden Residences, the First Mixed-Use Forest Town Private Condo. Find out why buyers are excited about the upcoming preview in April!
+                          - generic [ref=e1710]: tengahgardensavenuegls.com
+                      - 'link "Sponsored Trendy, wide fit for him & her: UNIQLO : C Sweat Wide Pants UNIQLO" [ref=e1712] [cursor=pointer]':
+                        - /url: https://www.uniqlo.com/sg/en/products/E471809-000?utm_source=outbrain&utm_medium=display&utm_content=display&utm_campaign=uq26325_core-essentials-apr_outbrain_mo2600452_tra_automatic-interest-angle5-genderless-sweat-wide-pants_sweatpants_ghq&obOrigUrl=true
+                        - generic [ref=e1715]: Sponsored
+                        - generic [ref=e1716]:
+                          - 'generic "Trendy, wide fit for him & her: UNIQLO : C Sweat Wide Pants" [ref=e1717]'
+                          - generic [ref=e1718]: UNIQLO
+                  - generic [ref=e1721]:
+                    - heading [level=2]
+                    - generic [ref=e1722]:
+                      - link "All-time top 20 recipes Good Food" [ref=e1724] [cursor=pointer]:
+                        - /url: http://www.bbcgoodfood.com/recipes/collection/all-time-top-20-recipes?obOrigUrl=true
+                        - generic [ref=e1727]:
+                          - generic "All-time top 20 recipes" [ref=e1728]
+                          - generic [ref=e1729]: Good Food
+                      - link "No-bake dessert recipes Good Food" [ref=e1731] [cursor=pointer]:
+                        - /url: http://www.bbcgoodfood.com/recipes/collection/no-bake-dessert-recipes?obOrigUrl=true
+                        - generic [ref=e1734]:
+                          - generic "No-bake dessert recipes" [ref=e1735]
+                          - generic [ref=e1736]: Good Food
+                      - link "Baked potato recipes Good Food" [ref=e1738] [cursor=pointer]:
+                        - /url: http://www.bbcgoodfood.com/recipes/collection/baked-potato-recipes?obOrigUrl=true
+                        - generic [ref=e1741]:
+                          - generic "Baked potato recipes" [ref=e1742]
+                          - generic [ref=e1743]: Good Food
+            - generic [ref=e1745]:
+              - heading "Related recipe collections" [level=4] [ref=e1746]
+              - generic [ref=e1747]:
+                - article [ref=e1749]:
+                  - link "View Pie recipes" [ref=e1752] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/collection/pie-recipes
+                    - img "Chicken, kale & mushroom pot pie" [ref=e1756]
+                  - link "Pie recipes" [ref=e1758] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/collection/pie-recipes
+                    - heading "Pie recipes" [level=4] [ref=e1759]
+                - article [ref=e1761]:
+                  - link "View Pumpkin pie recipes" [ref=e1764] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/collection/pumpkin-pie-recipes
+                    - img "Pumpkin pie topped with stem ginger cream" [ref=e1768]
+                  - link "Pumpkin pie recipes" [ref=e1770] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/collection/pumpkin-pie-recipes
+                    - heading "Pumpkin pie recipes" [level=4] [ref=e1771]
+                - article [ref=e1773]:
+                  - link "View Retro dessert" [ref=e1776] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/collection/retro-dessert-recipes
+                    - img "Iced buns with jam and cream" [ref=e1780]
+                  - link "Retro dessert" [ref=e1782] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/collection/retro-dessert-recipes
+                    - heading "Retro dessert" [level=4] [ref=e1783]
+                - article [ref=e1785]:
+                  - link "View Vegetarian pie" [ref=e1788] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/collection/vegetarian-pie-recipes
+                    - img "Chard, lemon & cheese filo pastry pie with slice out" [ref=e1792]
+                  - link "Vegetarian pie" [ref=e1794] [cursor=pointer]:
+                    - /url: https://www.bbcgoodfood.com/recipes/collection/vegetarian-pie-recipes
+                    - heading "Vegetarian pie" [level=4] [ref=e1795]
+    - generic [ref=e1801]:
+      - article [ref=e1803]:
+        - link "View Explore our recipe app" [ref=e1806] [cursor=pointer]:
+          - /url: https://immediate.onelink.me/OQap/np1ykpdl
+          - img "Good Food App Footer Prepped Not Processed" [ref=e1810]
+        - generic [ref=e1811]:
+          - link "Explore our recipe app" [ref=e1812] [cursor=pointer]:
+            - /url: https://immediate.onelink.me/OQap/np1ykpdl
+            - heading "Explore our recipe app" [level=4] [ref=e1813]
+          - paragraph [ref=e1815]: Subscribe now and get access to exclusive recipes, meal plans, podcasts and more.
+          - button "Try today" [ref=e1816] [cursor=pointer]:
+            - generic [ref=e1817]: Try today
+      - article [ref=e1819]:
+        - link "View Savour the season" [ref=e1822] [cursor=pointer]:
+          - /url: https://www.bbcgoodfood.com/subscribe?tab=digital&utm_source=fabric&utm_medium=brandsite&utm_campaign=326cspring-26&utm_content=footer-widget
+          - img "SM00175_Spring-brandsite footer Widget-180x180" [ref=e1826]
+        - generic [ref=e1827]:
+          - link "Savour the season" [ref=e1828] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/subscribe?tab=digital&utm_source=fabric&utm_medium=brandsite&utm_campaign=326cspring-26&utm_content=footer-widget
+            - heading "Savour the season" [level=4] [ref=e1829]
+          - paragraph [ref=e1831]: Turn ordinary meals into something special with Good Food All Access for just £9.99 for 6 month.
+          - button "Subscribe today" [ref=e1832] [cursor=pointer]:
+            - generic [ref=e1833]: Subscribe today
+      - article [ref=e1835]:
+        - link "View Podcast" [ref=e1838] [cursor=pointer]:
+          - /url: https://www.bbcgoodfood.com/feature/podcasts
+          - img "Good Food Podcast with Samuel Goldsmith cover" [ref=e1842]
+        - generic [ref=e1843]:
+          - link "Podcast" [ref=e1844] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/feature/podcasts
+            - heading "Podcast" [level=4] [ref=e1845]
+          - paragraph [ref=e1847]: Our food team shares tips, techniques and their all-time favourite recipes in our lively weekly podcast.
+          - button "More" [ref=e1848] [cursor=pointer]:
+            - generic [ref=e1849]: More
+    - contentinfo [ref=e1850]:
+      - generic [ref=e1852]:
+        - link "Good Food logo in white colour" [ref=e1854] [cursor=pointer]:
+          - /url: https://www.bbcgoodfood.com
+          - img "Good Food logo in white colour" [ref=e1856]
+        - list [ref=e1858]:
+          - listitem [ref=e1859]:
+            - link "Visit us on Facebook" [ref=e1860] [cursor=pointer]:
+              - /url: https://www.facebook.com/goodfoodeveryday
+              - generic [ref=e1861]:
+                - generic [ref=e1862]: Visit us on Facebook
+                - img [ref=e1865]
+          - listitem [ref=e1867]:
+            - link "Visit us on Twitter" [ref=e1868] [cursor=pointer]:
+              - /url: https://twitter.com/@BBCgoodfood
+              - generic [ref=e1869]:
+                - generic [ref=e1870]: Visit us on Twitter
+                - img [ref=e1873]
+          - listitem [ref=e1875]:
+            - link "Visit us on Instagram" [ref=e1876] [cursor=pointer]:
+              - /url: https://www.instagram.com/goodfoodeveryday
+              - generic [ref=e1877]:
+                - generic [ref=e1878]: Visit us on Instagram
+                - img [ref=e1881]
+          - listitem [ref=e1883]:
+            - link "Visit us on Pinterest" [ref=e1884] [cursor=pointer]:
+              - /url: http://uk.pinterest.com/goodfood
+              - generic [ref=e1885]:
+                - generic [ref=e1886]: Visit us on Pinterest
+                - img [ref=e1889]
+          - listitem [ref=e1891]:
+            - link "Visit us on Youtube" [ref=e1892] [cursor=pointer]:
+              - /url: https://www.youtube.com/@GoodFood
+              - generic [ref=e1893]:
+                - generic [ref=e1894]: Visit us on Youtube
+                - img [ref=e1897]
+          - listitem [ref=e1899]:
+            - link "Visit us on Tiktok" [ref=e1900] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@goodfood
+              - generic [ref=e1901]:
+                - generic [ref=e1902]: Visit us on Tiktok
+                - img [ref=e1905]
+          - listitem [ref=e1907]:
+            - link "Visit us on Rss" [ref=e1908] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/feed/atom/
+              - generic [ref=e1909]:
+                - generic [ref=e1910]: Visit us on Rss
+                - img [ref=e1913]
+      - generic [ref=e1916]:
+        - list [ref=e1918]:
+          - listitem [ref=e1919]:
+            - link "About us" [ref=e1920] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/about-bbc-good-food
+          - listitem [ref=e1921]:
+            - link "Contact Us" [ref=e1922] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/contact-us
+          - listitem [ref=e1923]:
+            - link "Privacy Queries" [ref=e1924] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/privacy-policy-form
+          - listitem [ref=e1925]:
+            - link "Privacy Policy" [ref=e1926] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/privacy/
+          - listitem [ref=e1927]:
+            - link "Terms & Conditions" [ref=e1928] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/terms-and-conditions/
+          - listitem [ref=e1929]:
+            - link "Cookies Policy" [ref=e1930] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/cookies/
+          - listitem [ref=e1931]:
+            - link "Complaints escalation" [ref=e1932] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/complaints-escalation/
+          - listitem [ref=e1933]:
+            - link "Advertise" [ref=e1934] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/brands/bbc-good-food-magazine/#advertising
+          - listitem [ref=e1935]:
+            - link "Accessibility" [ref=e1936] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/accessibility/
+          - listitem [ref=e1937]:
+            - link "Sustainability" [ref=e1938] [cursor=pointer]:
+              - /url: https://www.bbcgoodfood.com/feature/sustainability
+          - listitem [ref=e1939]:
+            - link "AI Policy" [ref=e1940] [cursor=pointer]:
+              - /url: https://www.immediate.co.uk/genai/
+          - listitem [ref=e1941]:
+            - link "Manage Privacy Settings" [ref=e1942] [cursor=pointer]:
+              - /url: "#"
+        - generic [ref=e1943]:
+          - link "Immediate company logo in white" [ref=e1945] [cursor=pointer]:
+            - /url: https://www.immediate.co.uk
+            - img "Immediate company logo in white" [ref=e1949]
+          - generic [ref=e1950]:
+            - generic [ref=e1951]: This website is owned and published by Immediate Media Company Limited. The domain name is used under licence from BBC Studios Distribution Limited.
+            - generic [ref=e1952]: © Immediate 2026
+      - list [ref=e1955]:
+        - listitem [ref=e1956]:
+          - link "Nutracheck.co.uk" [ref=e1957] [cursor=pointer]:
+            - /url: https://www.nutracheck.co.uk/Home?utm_source=goodfood&utm_medium=footer&utm_campaign=gf-footer
+        - listitem [ref=e1958]:
+          - link "OliveMagazine.com" [ref=e1959] [cursor=pointer]:
+            - /url: https://www.olivemagazine.com
+        - listitem [ref=e1960]:
+          - link "GoodFoodShow.com" [ref=e1961] [cursor=pointer]:
+            - /url: https://www.goodfoodshow.com/summer/?utm_source=bbcgoodfood.com&utm_medium=referral&utm_campaign=footer
+        - listitem [ref=e1962]:
+          - link "RadioTimes.com" [ref=e1963] [cursor=pointer]:
+            - /url: https://www.radiotimes.com
+        - listitem [ref=e1964]:
+          - link "HistoryExtra.com" [ref=e1965] [cursor=pointer]:
+            - /url: https://www.historyextra.com
+        - listitem [ref=e1966]:
+          - link "GardenersWorld.com" [ref=e1967] [cursor=pointer]:
+            - /url: https://www.gardenersworld.com
+        - listitem [ref=e1968]:
+          - link "MadeForMums.com" [ref=e1969] [cursor=pointer]:
+            - /url: https://www.madeformums.com
+      - list [ref=e1972]:
+        - listitem [ref=e1973]:
+          - link "Barbecue" [ref=e1974] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/barbecue-collections
+        - listitem [ref=e1975]:
+          - link "Dietary needs" [ref=e1976] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/dietary-needs-collections
+        - listitem [ref=e1977]:
+          - link "Healthy eating" [ref=e1978] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/healthy-eating-collections
+        - listitem [ref=e1979]:
+          - link "Seasonal" [ref=e1980] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/seasonal-food-collections
+        - listitem [ref=e1981]:
+          - link "Bread, pastry & cakes" [ref=e1982] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/bread-pastry-cake-collections
+        - listitem [ref=e1983]:
+          - link "Dinner ideas" [ref=e1984] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/dinner-idea-collections
+        - listitem [ref=e1985]:
+          - link "Nuts & seeds" [ref=e1986] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/nuts-and-seeds-collections
+        - listitem [ref=e1987]:
+          - link "Soups" [ref=e1988] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/soup-collections
+        - listitem [ref=e1989]:
+          - link "Breakfast" [ref=e1990] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/breakfast-collections
+        - listitem [ref=e1991]:
+          - link "Dinner party" [ref=e1992] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/dinner-party-collections
+        - listitem [ref=e1993]:
+          - link "Poultry" [ref=e1994] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/poultry-collections
+        - listitem [ref=e1995]:
+          - link "Special occasions" [ref=e1996] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/special-occasion-collections
+        - listitem [ref=e1997]:
+          - link "Casserole & slow cooker" [ref=e1998] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/casserole-slow-cooker-collections
+        - listitem [ref=e1999]:
+          - link "Drinks" [ref=e2000] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/drinks-collections
+        - listitem [ref=e2001]:
+          - link "Pulses & grains" [ref=e2002] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/pulses-and-grains-collections
+        - listitem [ref=e2003]:
+          - link "Sweet treats" [ref=e2004] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/sweet-treat-collections
+        - listitem [ref=e2005]:
+          - link "Cheese" [ref=e2006] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/cheese-collections
+        - listitem [ref=e2007]:
+          - link "Easter" [ref=e2008] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/all-easter-collections
+        - listitem [ref=e2009]:
+          - link "Quick & easy budget meals" [ref=e2010] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/easy-and-budget-collections
+        - listitem [ref=e2011]:
+          - link "Vegan" [ref=e2012] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/vegan-collections
+        - listitem [ref=e2013]:
+          - link "Christmas" [ref=e2014] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/christmas-collections
+        - listitem [ref=e2015]:
+          - link "Family friendly" [ref=e2016] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/family-friendly-collections
+        - listitem [ref=e2017]:
+          - link "Red meat & game" [ref=e2018] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/red-meat-and-game-collections
+        - listitem [ref=e2019]:
+          - link "Vegetables" [ref=e2020] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/vegetable-collections
+        - listitem [ref=e2021]:
+          - link "Cuisine" [ref=e2022] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/cuisine-collections
+        - listitem [ref=e2023]:
+          - link "Fish & seafood" [ref=e2024] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/fish-seafood-collections
+        - listitem [ref=e2025]:
+          - link "Religious events" [ref=e2026] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/religious-events-collections
+        - listitem [ref=e2027]:
+          - link "Vegetarian" [ref=e2028] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/vegetarian-collections
+        - listitem [ref=e2029]:
+          - link "Desserts" [ref=e2030] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/dessert-collections
+        - listitem [ref=e2031]:
+          - link "Fruit" [ref=e2032] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/category/fruit-collections
+        - listitem [ref=e2033]:
+          - link "Salads" [ref=e2034] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/recipes/collection/salad-collections
+        - listitem [ref=e2035]:
+          - link "US recipes" [ref=e2036] [cursor=pointer]:
+            - /url: https://www.bbcgoodfood.com/us
+  - alert [ref=e2037]
+  - generic [ref=e2038]:
+    - button [ref=e2039] [cursor=pointer]:
+      - img [ref=e2040]
+    - generic [ref=e2045]:
+      - generic [ref=e2046]:
+        - generic:
+          - img
+        - heading "Discover fresh flavours and endless inspiration" [level=1] [ref=e2047]
+        - heading "Enjoy 6 months of Good Food All Access for £9.99 and bring your table to life with recipes that are easy to follow and impossible to resist." [level=2] [ref=e2048]:
+          - list [ref=e2049]: Enjoy 6 months of Good Food All Access for £9.99 and bring your table to life with recipes that are easy to follow and impossible to resist.
+      - link "Subscribe now" [ref=e2052] [cursor=pointer]:
+        - /url: https://www.bbcgoodfood.com/subscribe/?utm_source=zephr&utm_medium=brandsite&utm_campaign=326ceaster-26&utm_content=metering-desktop-anon

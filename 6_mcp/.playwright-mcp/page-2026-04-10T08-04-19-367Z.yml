@@ -1,0 +1,897 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to Content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Newsletter" [ref=e9] [cursor=pointer]:
+          - /url: https://www.delish.com/email/delish-newsletter/
+          - img [ref=e11]
+          - text: Newsletter
+        - generic [ref=e15]:
+          - search [ref=e16]:
+            - generic [ref=e17]: Search
+            - generic [ref=e19]:
+              - textbox "Search" [ref=e20]:
+                - /placeholder: What are you hungry for?
+              - button "Search" [ref=e22] [cursor=pointer]:
+                - img [ref=e24]
+          - link "Delish" [ref=e26] [cursor=pointer]:
+            - /url: /
+            - img [ref=e29]
+          - generic [ref=e31]:
+            - link "Sign In" [ref=e33] [cursor=pointer]:
+              - /url: /auth/csrf?action=login&return_url=https%3A%2F%2Fwww.delish.com%2Fcooking%2Frecipe-ideas%2Fa38951978%2Fbanoffee-pie-recipe%2F
+              - text: Sign in
+            - link "Subscribe" [ref=e34] [cursor=pointer]:
+              - /url: https://store.delish.com/delish-unlimited-all-access-membership-2999.html?cds_tracking_code=del_topnav
+        - list [ref=e36]:
+          - listitem [ref=e37]:
+            - link "Recipes" [ref=e39] [cursor=pointer]:
+              - /url: /cooking/
+          - listitem [ref=e40]:
+            - link "Spring Recipes" [ref=e42] [cursor=pointer]:
+              - /url: /best-spring-recipes/
+          - listitem [ref=e43]:
+            - link "Occasions" [ref=e45] [cursor=pointer]:
+              - /url: /holiday-recipes/
+          - listitem [ref=e46]:
+            - link "Kitchen Tips" [ref=e48] [cursor=pointer]:
+              - /url: /kitchen-tools/
+          - listitem [ref=e49]:
+            - link "Food News & Trends" [ref=e51] [cursor=pointer]:
+              - /url: /food-news/
+          - listitem [ref=e52]:
+            - link "Member Exclusives" [ref=e54] [cursor=pointer]:
+              - /url: /delish-unlimited-member-exclusives/
+          - listitem [ref=e55]:
+            - link "About Us" [ref=e57] [cursor=pointer]:
+              - /url: /about/a26446372/about-us-contact-information-team-masthead/
+    - main [ref=e58]:
+      - iframe [ref=e62]:
+        - generic [ref=f241e2]:
+          - iframe [ref=f241e5]:
+            - generic [active] [ref=f267e1]:
+              - iframe [ref=f267e3]:
+                - generic [ref=f271e2] [cursor=pointer]:
+                  - img [ref=f271e3]
+                  - img "blue bg" [ref=f271e6]:
+                    - img [ref=f271e7]
+                  - img "SKY" [ref=f271e11]:
+                    - img [ref=f271e12]
+                  - region "Make your next trip happen" [ref=f271e16]:
+                    - img [ref=f271e17]
+                    - generic [ref=f271e23]:
+                      - text: ‌
+                      - generic [ref=f271e24]: Make‌
+                      - generic [ref=f271e25]: ‌
+                      - generic [ref=f271e26]: your‌
+                      - generic [ref=f271e27]: ‌
+                      - generic [ref=f271e28]: next‌
+                      - generic [ref=f271e29]: ‌
+                      - generic [ref=f271e30]: trip‌
+                      - generic [ref=f271e31]: ‌
+                      - generic [ref=f271e32]: happen‌
+                  - img [ref=f271e34]
+                  - img "AIRCRAFT" [ref=f271e37]:
+                    - img [ref=f271e38]
+                  - img "SIA Stacked" [ref=f271e42]:
+                    - img [ref=f271e43]
+                  - img "Mastercard" [ref=f271e47]:
+                    - img [ref=f271e48]
+                  - img "SGN":
+                    - img
+                  - region "HO CHI MINH CITY":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: HO‌
+                            - generic: ‌
+                            - generic: CHI‌
+                            - generic: ‌
+                            - generic: MINH‌
+                            - generic: ‌
+                            - generic: CITY‌
+                  - region "SGD":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: SGD‌
+                  - region "258*":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: 258*‌
+                  - region "from":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: from‌
+                  - generic:
+                    - img
+                  - region "Economy Class":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: Economy‌
+                            - generic: ‌
+                            - generic: Class‌
+                  - img "HGH":
+                    - img
+                  - region "HANGZHOU":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: HANGZHOU‌
+                  - region "438*":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: 438*‌
+                  - region "SGD":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: SGD‌
+                  - region "from":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: from‌
+                  - region "Economy Class":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: Economy‌
+                            - generic: ‌
+                            - generic: Class‌
+                  - generic:
+                    - img
+                  - img "LON":
+                    - img
+                  - region "SEOUL":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: SEOUL‌
+                  - region "SGD":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: SGD‌
+                  - region "608*":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: 608*‌
+                  - region "from":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: from‌
+                  - generic:
+                    - img
+                  - region "Economy Class":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: Economy‌
+                            - generic: ‌
+                            - generic: Class‌
+                  - img "MASTERCARD (MULTI DESTINATION) (SKY) (1)":
+                    - img
+                  - region "Book with Mastercard by 16 April to enjoy more rewards!":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: Book‌
+                            - generic: ‌
+                            - generic: with‌
+                            - generic: ‌
+                            - generic: Mastercard‌
+                            - generic: ‌
+                            - generic: by‌
+                            - generic: ‌
+                            - generic: 16‌
+                            - generic: ‌
+                            - generic: April‌
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: to‌
+                            - generic: ‌
+                            - generic: enjoy‌
+                            - generic: ‌
+                            - generic: more‌
+                            - generic: ‌
+                            - generic: rewards!‌
+                  - img "AIRCRAFT":
+                    - img
+                  - button "Book now":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: Book‌
+                            - generic: ‌
+                            - generic: now‌
+                  - region "*Terms and conditions apply.":
+                    - img
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - text: ‌
+                            - generic: "*‌"
+                            - generic: Terms‌
+                            - generic: ‌
+                            - generic: and‌
+                            - generic: ‌
+                            - generic: conditions‌
+                            - generic: ‌
+                            - generic: apply.‌
+              - iframe [ref=f267e4]:
+                
+          - generic [ref=f241e6]:
+            - generic:
+              - img [ref=f241e10] [cursor=pointer]
+              - button [ref=f241e12] [cursor=pointer]:
+                - img [ref=f241e13]
+      - generic [ref=e66]:
+        - navigation "breadcrumbs" [ref=e67]:
+          - list [ref=e68]:
+            - listitem [ref=e69]:
+              - link "Meals & Cooking" [ref=e70] [cursor=pointer]:
+                - /url: /cooking/
+            - listitem [ref=e71]:
+              - text: ">"
+              - link "Recipes" [ref=e72] [cursor=pointer]:
+                - /url: /cooking/recipe-ideas/
+            - text: ">"
+        - heading "Banoffee Pie" [level=1] [ref=e73]
+        - generic [ref=e75]:
+          - generic [ref=e76]:
+            - text: By
+            - link "Malcolm Livingston II" [ref=e77] [cursor=pointer]:
+              - /url: /author/235093/malcolm-livingston/
+          - time [ref=e78]: "Updated: Oct 27, 2022"
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - img "Star" [ref=e82]
+            - link "Be the first to review!" [ref=e84] [cursor=pointer]:
+              - /url: "#"
+          - link "Jump to recipe" [ref=e85] [cursor=pointer]:
+            - /url: "#"
+            - img [ref=e87]
+            - text: Jump to recipe
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - generic "Video Player" [ref=e93]:
+            - generic [ref=e95]:
+              - button "Play video" [ref=e96]:
+                - img "Play video" [ref=e97]
+              - img "Video poster" [ref=e98]
+            - generic [ref=e99]:
+              - status
+              - generic:
+                - generic: If You Love Banana Pudding, You Need To Know About Banoffee Pie
+                - generic: Delish US
+              - generic [ref=e100]:
+                - slider "Progress Bar" [ref=e101] [cursor=pointer]
+                - button "Previous Video" [disabled] [ref=e102]:
+                  - img [ref=e103]
+                - button "Play" [ref=e104] [cursor=pointer]:
+                  - img [ref=e105]
+                - button "Next Video" [ref=e106] [cursor=pointer]:
+                  - img [ref=e107]
+                - generic [ref=e108]:
+                  - button "UNMUTE" [ref=e109] [cursor=pointer]:
+                    - img [ref=e110]
+                  - slider "Volume" [ref=e111]: "0"
+                - generic [ref=e112]:
+                  - generic [ref=e113]: Current Time
+                  - generic [ref=e114]: 0:00
+                - generic [ref=e115]: /
+                - generic [ref=e116]:
+                  - generic [ref=e117]: Total Duration
+                  - generic [ref=e118]: 1:47
+                - button "Enter Full Screen" [ref=e120] [cursor=pointer]:
+                  - img [ref=e121]
+            - button "Select to Unmute" [ref=e123]:
+              - img "Unmute" [ref=e124]
+              - generic [ref=e125]: UNMUTE
+          - generic [ref=e126]:
+            - generic [ref=e127]:
+              - generic [ref=e128]:
+                - generic [ref=e129]: "Yields:"
+                - generic [ref=e130]: 6 - 8
+              - generic [ref=e131]:
+                - generic [ref=e132]: "Prep Time:"
+                - generic [ref=e133]:
+                  - generic [ref=e134]: "15"
+                  - generic [ref=e135]: mins
+              - generic [ref=e136]:
+                - generic [ref=e137]: "Total Time:"
+                - generic [ref=e138]:
+                  - generic [ref=e139]: "8"
+                  - generic [ref=e140]: hrs
+              - button "See All Nutritional Information" [ref=e142] [cursor=pointer]
+            - generic [ref=e144]:
+              - button "Save" [ref=e145] [cursor=pointer]:
+                - img [ref=e146]
+                - text: Save
+              - button "Print" [ref=e147] [cursor=pointer]:
+                - img [ref=e148]
+                - text: Print
+              - button "I Made It Button" [ref=e149] [cursor=pointer]:
+                - img [ref=e151]
+                - generic [ref=e152]: I made it
+            - generic [ref=e154]:
+              - img "Delish App Banner Logo" [ref=e157]
+              - generic [ref=e158]:
+                - generic [ref=e159]:
+                  - heading "Cooking is easier on the app." [level=2] [ref=e160]
+                  - paragraph [ref=e161]: Download for free!
+                - generic [ref=e162]:
+                  - img "Apple App Store Icon" [ref=e164] [cursor=pointer]
+                  - img "Get it on Google Play" [ref=e166] [cursor=pointer]
+            - generic [ref=e168]:
+              - paragraph [ref=e169]:
+                - text: If you’re unfamiliar with Banoffee pie, the concept is pretty straight-forward—
+                - link "Bananas" [ref=e170] [cursor=pointer]:
+                  - /url: https://www.delish.com/cooking/recipe-ideas/g63871207/best-banana-recipes/
+                - text: +
+                - link "Toffee" [ref=e171] [cursor=pointer]:
+                  - /url: https://www.delish.com/cooking/recipe-ideas/recipes/a50490/chocolate-toffee-recipe/
+                - text: = Banoffee. Developed in England in the 1970s to combine soft toffee (think
+                - link "dulce de leche" [ref=e172] [cursor=pointer]:
+                  - /url: https://www.delish.com/cooking/recipe-ideas/a27244513/dulce-de-leche-recipe/
+                - text: ) into a fruit pie, it traditionally consisted of a pastry crust base topped with toffee, bananas, and espresso-flavored whipped cream. It has since evolved to sit atop a graham cracker crust and to include chocolate ganache, which is the version you’ll find here. We love how impressive this
+                - link "pie" [ref=e173] [cursor=pointer]:
+                  - /url: https://www.delish.com/cooking/recipe-ideas/g28931947/best-pie-recipes/
+                - text: looks once assembled, and with minimal effort!
+              - paragraph [ref=e174]:
+                - strong [ref=e175]: Can I use store-bought ingredients?
+              - paragraph [ref=e176]:
+                - text: You
+                - emphasis [ref=e177]: could
+                - text: use a pre-made crust, dulce de leche, and whipped cream in a can and get this done in 15 minutes–we won’t judge. But if you’re looking for that extra special touch, we recommend going old school and making everything from scratch, from the
+                - link "graham cracker crust" [ref=e178] [cursor=pointer]:
+                  - /url: https://www.delish.com/cooking/recipe-ideas/a36617579/graham-cracker-crust-recipe/
+                - text: to the
+                - link "whipped cream" [ref=e179] [cursor=pointer]:
+                  - /url: https://www.delish.com/cooking/recipe-ideas/a24492200/how-to-make-homemade-whipped-cream/
+                - text: ". Tip: The best way to guarantee perfectly whipped cream is to keep everything as cold as possible, which means cold cream and a cold bowl. Stick your bowl in the freezer for 20 minutes beforehand, or place it over a bowl of ice while you’re whipping."
+              - paragraph [ref=e180]:
+                - strong [ref=e181]: What is dulce de leche?
+              - generic [ref=e183]:
+                - generic [ref=e184]: Advertisement - Continue Reading Below
+                - iframe [ref=e188]:
+                  - generic [ref=f243e3]:
+                    - link [ref=f243e5] [cursor=pointer]:
+                      - /url: https://www.linkedin.com/audience-network/?reporterProfileUrn=urn:li:fs_miniProfile:AFcAAFPF_CUBRa9jdpK7f441uRUtXLI_10hu1-4&entityUrn=urn:li:sponsoredCreative:1240554424&contentSource=ADS_LAN
+                      - img [ref=f243e6]
+                    - link [ref=f243e8] [cursor=pointer]:
+                      - /url: https://rtb-us-west.linkedin.com/lax/clk?trk=comp_CwEAAAGddmuIabtF0-sa2ctGbzzI5J9-fDM86Iur7j3jVsZW3yqAZrmSGP-n4EIJQrhtQcK2pK0qVLHshWN4blu8Ki2zaYsrWuHpECZWsmxqRlp0p-WbkpMcML-to3ds0Mb6jo2DAaDfUkxt56o7qHNhDsxfLkt3PGqpu9nUu0woQHgEa7MemhuWyHSbsGUchkIELeVXSKDjMFlT9XQV9zcKrX1tP3mBwqe4WoO_qs7z-FAYDc5jM4WmEr9nw84y2FDPwKgXW0DbDuSo6M_a1_WnMp8yAaYc7u-FUELjgk7zj8XxUVBTFnH8NIkbVywY6I4HJZ13wo5WNNIrV9hnyoIdyw9zaRVxbEkTQzw9JbPcx-vr3zDtSYIFiSX2aoq2tMW2g6LoyWEroV3Yljy8N9cIGjo2PzqSnVBlr-wqJ-siHqmR7BRAefyNKVXoegY27xJ31P4TTxXuKnd6Abx_ZdP9qRXo8JrK2CgIqwYeimsfygbfXh-LR6CVzhBXtQNi5C8Gg2EPbuhCNlY94KEX3NdSTUtKUT0ZLbZg0cyzNSQ9eJgOCkGXX1mQHvZRgBtpQirBEo04CVkzVL6LS5_uHHs4tARleKHG1BdnNAB3pwnV1FWDw5pl1Tr-a28E27iUG6Jh_CDp7x9hOo-WxkMS5B7VN0L-BApFVhIHl7obv_If7Pj5xcrGsuNCrcqN-kNLuKYrKVqBOYkAHnCoYp3IDGm3PznMqwymF0mmWZ3gB4M7DOtbnfhn_G6B5S6yBT2xpkbr5MDY1Q_Xn80GJl-SpwVLSz1a4jrP6J3cq3Nt5cvQx5pX8aMRY1lPBdKKGxOfSRdtGZHf6x64&action=click&laxrid=995fec5b-5175-49a7-a8e4-4c61fc0e303d&laxbid=2&eid=6&wpub=delish.com&crtype=su&laxerid=uESGWQdTWlIzGkT2hYO_-g&pid=pub-1301581561755234&adfmt=3&curlesc=https%3A%2F%2Fadclick.g.doubleclick.net%2Faclk%3Fsa%3DL%26ai%3DCvMFr-67YaYXRL8P3rtoPtIjl0QKSppCzX8_5_82MCcCNtwEQASC744ckYL-N9AXIAQngAgCoAwHIAwKqBNUCT9DxdHy9kLPR0ThnP5nLvlVQOXwhRq9f8cMiUw6Rh2MAOmfqT5DBcCn9QM27iwls19u9mcbqGMrRBejp_efnLxKvO2taAo2-bxVnO0sPJjQeR3NmBk8DbuaoUZ_nZCL_Tp9NLCXwo8WSpUevYFbTObejXE9tWpvF35TPLNX6JSM5nj90y_1zf5nn0OA7g1lS_Dk5R-fjbBJh3zqC_sAJCTOYjie-7d-a_DUnD5kSI1Fl3rmGdIyhek1qTP94TBak5ZBb1co6VcKlxsgrBn184PUHfI7E3bUTG2od1B3fneQPJWHrbDAwjkK9AnmG_PX8YeKxnW6ykJQTVIgsytDW21C9l4Y79sFeB52Ix2ur31OEEiNl2TtW-bYHGvM1Kvk4gKt3VNIyUgKvd7Ml84KvAj_QivKpX97AvCA9nPhOlZEp7qsmwiXwFAa-TJPUrGBhYsPA1ODgBAGABvPPuqbqpb7uXqAGIagHk9ixAqgHlNixAqgHldixAqgHmuGxAqgHpr4bqAeW2BuoB6qbsQKoB_-esQKoB9-fsQKoB62-sQKoB7_TsQLYBwDSCCwIgGEQATIIioKAgICAgAg6DYBAgMCAgICAqIACqANIvf3BOliU8qKg6eKTA_oLAggBgAwBqg0CU0fiDRMI0r2joOnikwMVw7tLBR00RDkq6g0TCL_GpKDp4pMDFcO7SwUdNEQ5KogO____________AdAVAYAXAbIXEBgMKgozNDkwMTc1Mzc5UAGqGBcJf2q89IQqFEESCjM0OTAxNzUzNzkYAQ%26num%3D1%26sig%3DAOD64_1O16ibL3d959HGLlUwODM-TnZwUA%26client%3Dca-pub-1301581561755234%26adurl%3D&wp=adiu-wAL6IUFS7vDADlENO4ThWkraHbsciItpA&urle=CwEAAAGddmuIbVRiLKb3uopyqSk5hC2IEyaPoZWG5BQLLPXnv_6uaepSMylFOvXj9XftWOmAt01Wq1Oq_mxJWxEJ0UC9Kfdo8tPnWQn0okGZfx6_pmxWmqWTUlJTvRMG4yi2Y7_3VF02TeU&urlhash=9sAn&hmns=v2%7Ei9flq_ykht6C2v_5h9qf1-iy9rxhXS-3-r6JhJbO0ew3WbLpyIbLsIGz583GmaLqz4mk8ITCmvLHi7OwlbL7pfvJlt2QpYrOgquc1-mpncaQpPTJ67SdzP2-kcD12Y7H3Ji0_o7e7avrpOquyv3J6J7Iuo2smeLhw4Cm_JLEoKU2ZkkQfToQWAseChViO1MVI3cSD30jFQ8jL0ZRJH8aAU8Ufm0dQno8Ehhhc0YcLmJJBzp9EQU8c1QCOmNOBD99KHdTASB8DQ8sc1gKJikjRGszDkk7MAFPYGheRmZrXUVYUDB8WwthLlYPOHRXAmgmGUt1K34mV1xzLmg6Fh4TcP_n1My-59Ka6-ywmOO7isKt98KKqPXC4_f2noLzq8jSksKk7MWT9-6r8vfkxputsorT5a-I06D50IbelLbq25Sq9cKGx5rElqrug8Cl6NiBuPO_uf3B246849aFuqiAgtaUtvzZkK_swfDgtMr7pYaJx_m83Znl4dGcq_LbirmTZDkARGpyIERxMQJFJWEdGTl3Qw49%7E_6yjrTY-F1RWT3UmV0sARz4qdCJXS3UmOTsZUl9DOEc0AhtSMicbTjQydCJTS3UmOSYBVlZPdSZXSxtJMSd0IldLdSY5PRtCX08ySTgsF0A2JnQiUkt1JjUtFEJWT3AmV0sBVTA_dCKo1KktIzgBXFZPfSZXSwdJIzF9KBY4HEd4GBxIMCoFSSUuEVI0I3QiV0t1Jj4oFFZWT3UmV0sSSjYtdCJXS3UmNCMUQFZPdSZXSwJCL3p0IldLdSYnJh1KVk91JldLBkUlPHQi9051JiQoB05WT_ElV0sGRTY8dCL3TnUmJCgUTlZPQSVXSwZFNC90Ik9LdSYkKAVCVk9tJldLEVYvOXQiVUt1JiEiBkdWT3UmV0sDTyAidCKdSHUmISIdQ1ZPjyZXSxdOOy50IlBLdSYhJBlDVk_KJldLF0czO3QiV0t1JiQuHEJfe0xDNntGQmJ_QB4yLURFNCpAFWF6WBRmLxELY3xFRHpyQkBiZhcXYHsQRTJ7QBNuLhZKNDN0IldLdSY0JxZfVk91JldLFkokM3QiV0t1JjQnBl9WT3UmV0sWSiM5dCKotIrZOi8ZQ1dLGEIzPnUmIyQGUldLAUkzPnUmIyQGQFdLAUkyLXUmIzgHXldLAVUlMnUmIy4HXldLAUMlMnUmNSgdR1ZPdSZXSxdKMj10IkdLdSY-LRZJVk90JldLHEAzLnQiVkt1Jg%7EAP8tjkELgjAYhv_Kx04KMjf1c6NO0aHCpINB3WTKwuFyoutS9N-ziOf2wMP7vogZyYpwgZRjTqWkWUIi8lCLLN3TWKtipAyCUrVm8G7u1nAYvLawCDhVcAXOao61CGEzjlZfdFMYH2MqaJpDUOzP5TECa3oNO932LoRtN7m7jnmWU_YFKnVTk_kny7iff48ESiYTTBjPyPsDzjwuTqgAAAA
+                      - generic [ref=f243e9]:
+                        - img [ref=f243e12]
+                        - generic [ref=f243e13]:
+                          - generic [ref=f243e14]:
+                            - img "Aidan Khoo" [ref=f243e16]
+                            - generic [ref=f243e17]:
+                              - generic [ref=f243e18]: Aidan Khoo
+                              - generic [ref=f243e19]: Director, Management Consulting | Assisting clients to feel confident in their business strategy and its ability to deliver on their priorities
+                              - generic [ref=f243e20]:
+                                - generic [ref=f243e21]: Promoted by
+                                - generic [ref=f243e22]: Forvis Mazars in Singapore
+                          - generic [ref=f243e23]: "In my earlier post, I shared my perspective on DPM Gan’s call for companies to prepare for overseas expansion despite ongoing volatility. Data from the Forvis Mazars APAC C‑suite barometer: Outlook 2026 suggests many leaders in the region are already doing exactly that but with a clear recalibration in how they expand. The research shows that more than three‑quarters of APAC leaders have at least some international expansion plans, with a strong regional focus. What’s changed is the intent behind these moves. In client conversations, overseas expansion is less about aggressive growth and more about building resilience through diversification, while keeping operating complexity manageable. To help structure these discussions, a one‑page overseas expansion readiness checklist helps surface blind spots early, while decisions are still easy to adjust. It’s not a scorecard and not a sales tool — just a practical way to make risk visible before complexity sets in. You can access the full APAC C-suite barometer outlook 2026 here https://lnkd.in/gFYBV6fQ If overseas expansion is on your agenda over the next 12–24 months, feel free to reach out and let's have a discussion! #InternationalExpansion #BusinessStrategy #APAC Forvis Mazars in Singapore"
+                          - generic [ref=f243e24]:
+                            - generic [ref=f243e25]:
+                              - img "Forvis Mazars in Singapore" [ref=f243e27]
+                              - generic [ref=f243e28]: Forvis Mazars in Singapore
+                            - generic [ref=f243e29]: Learn more
+              - paragraph [ref=e189]:
+                - text: If you don’t have the mental energy (or a candy thermometer) to make
+                - link "caramel" [ref=e190] [cursor=pointer]:
+                  - /url: https://www.delish.com/cooking/recipe-ideas/a24568214/how-to-make-caramel/
+                - text: "but still want that homemade taste, dulce de leche is the way to go. Making it involves boiling a closed can of condensed milk long enough that it turns into sweet and creamy dulce de leche, also known as milk jam. It’s super simple, just be warned: You"
+                - emphasis [ref=e191]: must
+                - text: make sure to keep the can covered in water for the entire cooking time. We’ve never had a can explode, but it
+                - emphasis [ref=e192]: is
+                - text: possible. Also, although you might be tempted to skip removing the label and just boiling the can as is, take the extra step to avoid making a sticky mess of your pot.
+              - paragraph [ref=e193]:
+                - strong [ref=e194]: Can I make this ahead?
+              - paragraph [ref=e195]:
+                - text: While we suggest making this pie as close to serving time as possible, it will keep for up to 48 hours in the fridge. Any longer and the whipped cream will begin to weep, and the bananas will start oxidizing. You
+                - emphasis [ref=e196]: can
+                - text: make the dulce de leche ahead of time—let it cool and remove it from the can, and it will keep in the fridge for up to 1 month.
+              - paragraph [ref=e197]: "Last minute tip: We do recommend using dark rather than milk or semisweet chocolate. Dark's slight bitterness helps cut the sweetness of this pie. Our go-to brands for dark chocolate are Hu and Valrhona, but you can use whatever is available."
+              - paragraph [ref=e198]: Made this? Let us know how it went in the comments below!
+            - generic [ref=e200]:
+              - generic [ref=e201]:
+                - heading "Ingredients" [level=2] [ref=e203]
+                - generic [ref=e204]:
+                  - generic [ref=e205]:
+                    - heading "Crust & Dulce de Leche" [level=3] [ref=e206]
+                    - list [ref=e207]:
+                      - listitem [ref=e208]:
+                        - checkbox [ref=e211] [cursor=pointer]
+                        - generic [ref=e212] [cursor=pointer]:
+                          - strong [ref=e213]: "1"
+                          - paragraph [ref=e214]: (6-oz.) pre-made graham cracker crust
+                      - listitem [ref=e215]:
+                        - checkbox [ref=e218] [cursor=pointer]
+                        - generic [ref=e219] [cursor=pointer]:
+                          - strong [ref=e220]: "1"
+                          - paragraph [ref=e221]: (14-oz.) can condensed milk, or 14-oz. pre-made dulce de leche
+                  - generic [ref=e222]:
+                    - heading "Ganache, Filling & Whipped Cream" [level=3] [ref=e223]
+                    - list [ref=e224]:
+                      - listitem [ref=e225]:
+                        - checkbox [ref=e228] [cursor=pointer]
+                        - generic [ref=e229] [cursor=pointer]:
+                          - strong [ref=e230]: "1"
+                          - strong [ref=e231]: tsp.
+                          - paragraph [ref=e232]: cocoa butter
+                      - listitem [ref=e233]:
+                        - checkbox [ref=e236] [cursor=pointer]
+                        - generic [ref=e237] [cursor=pointer]:
+                          - strong [ref=e238]: 1/3
+                          - strong [ref=e239]: cup
+                          - paragraph [ref=e240]: dark chocolate pieces, plus more for garnish
+                      - listitem [ref=e241]:
+                        - checkbox [ref=e244] [cursor=pointer]
+                        - generic [ref=e245] [cursor=pointer]:
+                          - strong [ref=e246]: "1"
+                          - strong [ref=e247]: cup
+                          - paragraph [ref=e248]: heavy cream, divided
+                      - listitem [ref=e249]:
+                        - checkbox [ref=e252] [cursor=pointer]
+                        - generic [ref=e253] [cursor=pointer]:
+                          - strong [ref=e254]: "5"
+                          - paragraph [ref=e255]: bananas
+                      - listitem [ref=e256]:
+                        - checkbox [ref=e259] [cursor=pointer]
+                        - paragraph [ref=e261] [cursor=pointer]: 2 tbsp. plus 2 tsp. powdered sugar
+                      - listitem [ref=e262]:
+                        - checkbox [ref=e265] [cursor=pointer]
+                        - paragraph [ref=e267] [cursor=pointer]: Kosher salt
+                  - button "See All Nutritional Information" [ref=e268] [cursor=pointer]
+                  - generic [ref=e270]:
+                    - generic [ref=e271] [cursor=pointer]: Keep screen awake
+                    - switch "Keep screen awake" [ref=e273] [cursor=pointer]
+                - region "You’ll Also Love:" [ref=e277]:
+                  - heading "You’ll Also Love:" [level=2] [ref=e279]
+                  - generic [ref=e280]:
+                    - link "Read more about Banana Cream Pie" [ref=e282] [cursor=pointer]:
+                      - /url: https://www.delish.com/cooking/recipe-ideas/a41093683/classic-banana-cream-pie-recipe/
+                      - heading "Banana Cream Pie" [level=3] [ref=e283]
+                    - link "Read more about Caramel Apple Pie" [ref=e285] [cursor=pointer]:
+                      - /url: https://www.delish.com/cooking/recipe-ideas/a65554039/easy-caramel-apple-pie-recipe/
+                      - heading "Caramel Apple Pie" [level=3] [ref=e286]
+                    - link "Read more about Tamale Pie" [ref=e288] [cursor=pointer]:
+                      - /url: https://www.delish.com/cooking/recipe-ideas/a46964/tamale-pie/
+                      - heading "Tamale Pie" [level=3] [ref=e289]
+                    - link "Read more about Key Lime Bars" [ref=e291] [cursor=pointer]:
+                      - /url: https://www.delish.com/cooking/recipe-ideas/a20730229/best-key-lime-bars-recipe/
+                      - heading "Key Lime Bars" [level=3] [ref=e292]
+                    - link "Read more about Vegan Pumpkin Pie" [ref=e294] [cursor=pointer]:
+                      - /url: https://www.delish.com/cooking/recipe-ideas/a28449365/easy-vegan-pumpkin-pie-recipe/
+                      - heading "Vegan Pumpkin Pie" [level=3] [ref=e295]
+                    - link "Read more about Saltine Toffee" [ref=e297] [cursor=pointer]:
+                      - /url: https://www.delish.com/cooking/recipe-ideas/a69665016/saltine-toffee-recipe/
+                      - heading "Saltine Toffee" [level=3] [ref=e298]
+                    - link "Read more about Blueberry Cheesecake" [ref=e300] [cursor=pointer]:
+                      - /url: https://www.delish.com/cooking/recipe-ideas/a27260642/best-blueberry-cheesecake-recipe/
+                      - heading "Blueberry Cheesecake" [level=3] [ref=e301]
+                    - button "We've got more GET THE RECIPES" [ref=e303] [cursor=pointer]:
+                      - generic [ref=e304]:
+                        - generic [ref=e305]: We've got more
+                        - link "GET THE RECIPES" [ref=e306]:
+                          - /url: https://www.delish.com/cooking/recipe-ideas/
+              - generic [ref=e308]:
+                - generic [ref=e309]:
+                  - button "Save" [ref=e310] [cursor=pointer]:
+                    - img [ref=e311]
+                    - text: Save
+                  - button "Print" [ref=e312] [cursor=pointer]:
+                    - img [ref=e313]
+                    - text: Print
+                  - button "I Made It Button" [ref=e314] [cursor=pointer]:
+                    - img [ref=e316]
+                    - generic [ref=e317]: I made it
+                - heading "Directions" [level=2] [ref=e319]
+                - list [ref=e320]:
+                  - listitem [ref=e321]:
+                    - heading "Make the dulce de leche:" [level=3] [ref=e322]
+                    - list [ref=e323]:
+                      - listitem [ref=e324]:
+                        - generic [ref=e325]: Step
+                        - text: 1 Remove the label from the condensed milk can, scrubbing off any sticky bits under running water. In a large pot, place the can on its side, then add enough water to fully submerge the can. Bring the water to a boil then turn the heat down to medium. Continue to cook the can for 5 hours, adding water as necessary to keep can submerged.
+                      - listitem [ref=e326]:
+                        - generic [ref=e327]: Step
+                        - text: 2 After 5 hours, use tongs to remove the can and place it in a bowl of ice water to cool completely. Refrigerate for about 2 hours before opening.
+                      - listitem [ref=e328]:
+                        - generic [ref=e329]: Step
+                        - text: 3 Meanwhile, preheat oven to 375° and bake the crust until golden, about 6-10 minutes. Set aside to cool.
+                  - listitem [ref=e330]:
+                    - heading "Make the ganache:" [level=3] [ref=e331]
+                    - list [ref=e332]:
+                      - listitem [ref=e333]:
+                        - generic [ref=e334]: Step
+                        - text: 1 In a large bowl, add the cocoa butter and chocolate. In a small pot, bring ¼ cup heavy cream to a simmer and immediately pour over the cocoa butter and chocolate. Let sit for about 3 minutes, then whisk to combine. (It should appear thick, shiny, and emulsified.)
+                      - listitem [ref=e335]:
+                        - generic [ref=e336]: Step
+                        - text: 2 Pour the ganache into the cooled crust, tilting the crust to coat the bottoms and sides as you go. Freeze the chocolate-coated crust for about 3 to 5 minutes. Remove from the freezer and sprinkle the top of the ganache with 2 pinches salt.
+                  - listitem [ref=e337]:
+                    - heading "Assemble the pie:" [level=3] [ref=e338]
+                    - list [ref=e339]:
+                      - listitem [ref=e340]:
+                        - generic [ref=e341]: Step
+                        - text: 1 Peel and cut bananas into ¼” slices. Using a spoon or an offset spatula, spread a third of the dulce de leche evenly across top of ganache. Arrange banana slices in concentric circles, starting near the crust and finishing in the center. Spread another third of dulce de leche, followed by more sliced bananas. Finish with remaining dulce de leche and sliced bananas. Refrigerate pie while you whip the cream.
+                  - listitem [ref=e342]:
+                    - heading "Make the whipped cream:" [level=3] [ref=e343]
+                    - list [ref=e344]:
+                      - listitem [ref=e345]:
+                        - generic [ref=e346]: Step
+                        - text: 1 In a large (preferably cold) bowl, whip the remaining ¾ cup cream with the sugar until medium to stiff peaks form. Take the pie out of the fridge and apply the whipped cream on top as you desire.
+                  - listitem [ref=e347]:
+                    - heading "Finish the pie:" [level=3] [ref=e348]
+                    - list [ref=e349]:
+                      - listitem [ref=e350]:
+                        - generic [ref=e351]: Step
+                        - text: 1 Using a microplane, grate a few pieces of dark chocolate on top. Refrigerate for about 2 hours before slicing and serving.
+            - generic [ref=e352]:
+              - generic "I Made It Action" [ref=e353] [cursor=pointer]:
+                - generic [ref=e354]:
+                  - img "Check icon" [ref=e355]
+                  - generic [ref=e356]: I made it
+              - button "Rate it"
+            - generic [ref=e357]:
+              - generic [ref=e360]:
+                - generic [ref=e361]:
+                  - img "slice of banoffee pie topped with whipped cream and chocolate shavings on a white plate" [ref=e362]
+                  - link "pinterest" [ref=e363] [cursor=pointer]:
+                    - /url: //pinterest.com/pin/create/button/?url=https://www.delish.com/cooking/recipe-ideas/a38951978/banoffee-pie-recipe/&description=Delish&media=https://hips.hearstapps.com/hmg-prod/images/banoffeepie2-1645133690.jpg?resize=1600:*
+                    - img "pinterest"
+                - generic [ref=e365]: Erik bernstein
+              - paragraph
+              - document [ref=e369]:
+                - main [ref=e371]:
+                  - article [ref=e372]:
+                    - heading "Hungry for weeknight-approved recipes (that basically make themselves)?" [level=3] [ref=e373]
+                    - paragraph [ref=e374]: We've got you covered.
+                    - generic [ref=e375]:
+                      - group [ref=e376]:
+                        - generic [ref=e377]: Email address
+                        - textbox "Can we get your email address?" [ref=e378]
+                      - button "SEND ME THE RECIPES!" [ref=e379] [cursor=pointer]
+                    - paragraph [ref=e380]:
+                      - text: By signing up, I agree to the
+                      - link "Terms of Use" [ref=e381] [cursor=pointer]:
+                        - /url: https://www.hearst.com/-/us-magazines-terms-of-use
+                      - text: (including the
+                      - link "dispute resolution procedures" [ref=e382] [cursor=pointer]:
+                        - /url: https://www.hearst.com/-/us-magazines-terms-of-use#_DISPUTE_RESOLUTION
+                      - text: ) and have reviewed
+                      - generic [ref=e383]:
+                        - text: the
+                        - link "Privacy Notice" [ref=e384] [cursor=pointer]:
+                          - /url: https://www.hearst.com/-/us-magazines-privacy-notice
+                        - text: .
+                      - text: This site is protected by reCAPTCHA and the Google
+                      - link "Privacy Policy" [ref=e385] [cursor=pointer]:
+                        - /url: https://policies.google.com/privacy
+                      - text: and
+                      - link "Terms of Service" [ref=e386] [cursor=pointer]:
+                        - /url: https://policies.google.com/terms
+                      - text: apply.
+        - generic [ref=e389]:
+          - iframe [ref=e397]:
+            - iframe [ref=f242e2]:
+              - generic [active] [ref=f266e1]:
+                - iframe [ref=f266e3]:
+                  - generic [ref=f269e3]:
+                    - iframe [ref=f269e6]:
+                      
+                    - generic [ref=f269e7]:
+                      - generic:
+                        - img [ref=f269e11] [cursor=pointer]
+                        - button [ref=f269e13] [cursor=pointer]:
+                          - img [ref=f269e14]
+                - img [ref=f266e4]
+                - img
+          - iframe [ref=e405]:
+            - generic [ref=f244e3]:
+              - link [ref=f244e5] [cursor=pointer]:
+                - /url: https://www.linkedin.com/audience-network/?reporterProfileUrn=urn:li:fs_miniProfile:AFcAAFPF_CUBRa9jdpK7f441uRUtXLI_10hu1-4&entityUrn=urn:li:sponsoredCreative:1384520246&contentSource=ADS_LAN
+                - img [ref=f244e6]
+              - link "A*STAR - Agency for Science, Technology and Research A*STAR - Agency for Science, Technology and Research" [ref=f244e8] [cursor=pointer]:
+                - /url: https://media.licdn.com/dms/document/media/v2/D561FAQHoL3N4jPM_Kg/feedshare-document-url-metadata-scrapper-pdf/B56Z1HC2yWKkA4-/0/1775013426375?e=1776412800&v=beta&t=7T-QHD0bdN1S22nGaQWs7jwEu63IcM1BclB3G-bdrfM
+                - generic [ref=f244e10]:
+                  - img "A*STAR - Agency for Science, Technology and Research" [ref=f244e12]
+                  - generic [ref=f244e13]: A*STAR - Agency for Science, Technology and Research
+              - generic [ref=f244e14]:
+                - list [ref=f244e17]:
+                  - listitem [ref=f244e18]:
+                    - img "1" [ref=f244e19]
+                  - listitem [ref=f244e20]:
+                    - img "2" [ref=f244e21]
+                  - listitem [ref=f244e22]:
+                    - img "3" [ref=f244e23]
+                - link [ref=f244e24] [cursor=pointer]:
+                  - /url: https://media.licdn.com/dms/document/media/v2/D561FAQHoL3N4jPM_Kg/feedshare-document-url-metadata-scrapper-pdf/B56Z1HC2yWKkA4-/0/1775013426375?e=1776412800&v=beta&t=7T-QHD0bdN1S22nGaQWs7jwEu63IcM1BclB3G-bdrfM
+                  - generic [ref=f244e25]:
+                    - generic [ref=f244e26]: Prof Nick Barker - Colorectal Cancer Awareness Month
+                    - generic [ref=f244e27]: "Colorectal cancer is one of Singapore’s most common cancers, with about 2,600 new cases each year — and rising among younger adults. To understand and tackle colorectal cancer, scientists first need to know where it begins. Prof Nick Barker’s research has helped transform how colorectal cancer is studied at its source. One of his key contributions was identifying Lgr5, a marker that allows researchers to pinpoint the adult intestinal stem cells responsible for renewing the lining of the colon. Before this, these cells were difficult to define and track with confidence. With Lgr5, scientists could observe these cells more directly during repair, and as cancer develops. That shift gave researchers a much clearer way to study how colorectal cancer begins, and to build more realistic lab models to study the disease and compare treatment responses. Prof Barker’s landmark Nature paper on Lgr5 has been cited more than 4,500 times, a testament to its global impact on stem cell and cancer research. #FacesofASTAR #ColorectalCancer #CancerResearch"
+              - link "Download document" [ref=f244e28] [cursor=pointer]:
+                - /url: https://media.licdn.com/dms/document/media/v2/D561FAQHoL3N4jPM_Kg/feedshare-document-url-metadata-scrapper-pdf/B56Z1HC2yWKkA4-/0/1775013426375?e=1776412800&v=beta&t=7T-QHD0bdN1S22nGaQWs7jwEu63IcM1BclB3G-bdrfM
+                - generic [ref=f244e29]: Download document
+      - generic [ref=e407]: Advertisement - Continue Reading Below
+      - generic [ref=e409]:
+        - generic [ref=e410]:
+          - heading "Recipes" [level=2] [ref=e412]:
+            - link "Recipes" [ref=e413] [cursor=pointer]:
+              - /url: /cooking/recipe-ideas/
+          - generic [ref=e414]:
+            - link "homemade flaky biscuits Homemade Biscuits Star 35 mins Save recipe" [ref=e415] [cursor=pointer]:
+              - /url: /a23712163/easy-biscuits-recipe/
+              - generic [ref=e417]:
+                - img "homemade flaky biscuits"
+              - generic [ref=e418]:
+                - paragraph [ref=e419]:
+                  - generic [ref=e420]: Homemade Biscuits
+                - generic [ref=e421]:
+                  - img "Star" [ref=e425]
+                  - generic [ref=e426]:
+                    - generic [ref=e428]: 35 mins
+                    - button "Save recipe" [ref=e429]:
+                      - img [ref=e430]
+            - link "Creamy Asparagus Bacon Risotto Creamy Asparagus Bacon Risotto Star 45 mins Save recipe" [ref=e431] [cursor=pointer]:
+              - /url: /cooking/recipe-ideas/recipes/a46843/creamy-asparagus-bacon-risotto-recipe/
+              - generic [ref=e433]:
+                - img "Creamy Asparagus Bacon Risotto"
+              - generic [ref=e434]:
+                - paragraph [ref=e435]:
+                  - generic [ref=e436]: Creamy Asparagus Bacon Risotto
+                - generic [ref=e437]:
+                  - img "Star" [ref=e441]
+                  - generic [ref=e442]:
+                    - generic [ref=e444]: 45 mins
+                    - button "Save recipe" [ref=e445]:
+                      - img [ref=e446]
+            - link "rigatoni tossed in a creamy vegan tuscan sauce with spinach and sundried tomatoes Vegan Creamy Tuscan Pasta Star 30 mins Save recipe" [ref=e447] [cursor=pointer]:
+              - /url: /a63351945/vegan-creamy-tuscan-pasta-recipe/
+              - generic [ref=e449]:
+                - img "rigatoni tossed in a creamy vegan tuscan sauce with spinach and sundried tomatoes"
+              - generic [ref=e450]:
+                - paragraph [ref=e451]:
+                  - generic [ref=e452]: Vegan Creamy Tuscan Pasta
+                - generic [ref=e453]:
+                  - img "Star" [ref=e457]
+                  - generic [ref=e458]:
+                    - generic [ref=e460]: 30 mins
+                    - button "Save recipe" [ref=e461]:
+                      - img [ref=e462]
+            - link "Slow-Cooker Cajun Alfredo Slow-Cooker Cajun Alfredo Star 2 hrs 30 mins Save recipe" [ref=e463] [cursor=pointer]:
+              - /url: /a30706881/slow-cooker-cajun-alfredo-pasta-recipe/
+              - generic [ref=e465]:
+                - img "Slow-Cooker Cajun Alfredo"
+              - generic [ref=e466]:
+                - paragraph [ref=e467]:
+                  - generic [ref=e468]: Slow-Cooker Cajun Alfredo
+                - generic [ref=e469]:
+                  - img "Star" [ref=e473]
+                  - generic [ref=e474]:
+                    - generic [ref=e476]: 2 hrs 30 mins
+                    - button "Save recipe" [ref=e477]:
+                      - img [ref=e478]
+        - generic [ref=e482]:
+          - link "seared salmon in spinach artichoke sauce 30-Minute April Dinners" [ref=e483] [cursor=pointer]:
+            - /url: /g70954965/30-minute-april-dinner-recipes/
+            - generic [ref=e485]:
+              - img "seared salmon in spinach artichoke sauce"
+            - paragraph [ref=e487]:
+              - generic [ref=e488]: 30-Minute April Dinners
+          - link "a stack of french toast on a white plate topped with butter and maple syrup French Toast Star 30 mins Save recipe" [ref=e491] [cursor=pointer]:
+            - /url: /a42923660/best-french-toast-recipe/
+            - generic [ref=e493]:
+              - img "a stack of french toast on a white plate topped with butter and maple syrup"
+            - generic [ref=e494]:
+              - paragraph [ref=e495]:
+                - generic [ref=e496]: French Toast
+              - generic [ref=e497]:
+                - img "Star" [ref=e501]
+                - generic [ref=e502]:
+                  - generic [ref=e504]: 30 mins
+                  - button "Save recipe" [ref=e505]:
+                    - img [ref=e506]
+          - link "Plate of pasta topped with chicken, bacon, and drizzled sauce. Chicken-Bacon-Ranch Pasta Salad Star 25 mins Save recipe" [ref=e507] [cursor=pointer]:
+            - /url: /cooking/recipe-ideas/recipes/a47095/chicken-bacon-ranch-pasta-salad-recipe/
+            - generic [ref=e509]:
+              - img "Plate of pasta topped with chicken, bacon, and drizzled sauce."
+            - generic [ref=e510]:
+              - paragraph [ref=e511]:
+                - generic [ref=e512]: Chicken-Bacon-Ranch Pasta Salad
+              - generic [ref=e513]:
+                - img "Star" [ref=e517]
+                - generic [ref=e518]:
+                  - generic [ref=e520]: 25 mins
+                  - button "Save recipe" [ref=e521]:
+                    - img [ref=e522]
+          - link "lemon tart Lemon Tart Star 5 hrs 30 mins Save recipe" [ref=e523] [cursor=pointer]:
+            - /url: /a70898160/best-lemon-tart-recipe/
+            - generic [ref=e525]:
+              - img "lemon tart"
+            - generic [ref=e526]:
+              - paragraph [ref=e527]:
+                - generic [ref=e528]: Lemon Tart
+              - generic [ref=e529]:
+                - img "Star" [ref=e533]
+                - generic [ref=e534]:
+                  - generic [ref=e536]: 5 hrs 30 mins
+                  - button "Save recipe" [ref=e537]:
+                    - img [ref=e538]
+        - generic [ref=e540]:
+          - link "creamy garlicky alfredo ditalini Creamy Garlicky Alfredo Ditalini Star 45 mins Save recipe" [ref=e541] [cursor=pointer]:
+            - /url: /a62720848/creamy-garlic-alfredo-ditalini-recipe/
+            - generic [ref=e543]:
+              - img "creamy garlicky alfredo ditalini"
+            - generic [ref=e544]:
+              - paragraph [ref=e545]:
+                - generic [ref=e546]: Creamy Garlicky Alfredo Ditalini
+              - generic [ref=e547]:
+                - img "Star" [ref=e551]
+                - generic [ref=e552]:
+                  - generic [ref=e554]: 45 mins
+                  - button "Save recipe" [ref=e555]:
+                    - img [ref=e556]
+          - link "sliced lemon bars topped with powdered sugar Lemon Bars Star 1 hr 30 mins Save recipe" [ref=e557] [cursor=pointer]:
+            - /url: /a52125/lemon-bars-recipe/
+            - generic [ref=e559]:
+              - img "sliced lemon bars topped with powdered sugar"
+            - generic [ref=e560]:
+              - paragraph [ref=e561]:
+                - generic [ref=e562]: Lemon Bars
+              - generic [ref=e563]:
+                - img "Star" [ref=e567]
+                - generic [ref=e568]:
+                  - generic [ref=e570]: 1 hr 30 mins
+                  - button "Save recipe" [ref=e571]:
+                    - img [ref=e572]
+          - link "pistachio tiramisu 37 Best Spring Desserts" [ref=e573] [cursor=pointer]:
+            - /url: /g70967595/spring-dessert-recipes/
+            - generic [ref=e575]:
+              - img "pistachio tiramisu"
+            - paragraph [ref=e577]:
+              - generic [ref=e578]: 37 Best Spring Desserts
+          - link "chicken thighs topped with cilantro and lime pieces Cilantro-Lime Chicken Star 55 mins Save recipe" [ref=e581] [cursor=pointer]:
+            - /url: /a48247/cilantro-lime-chicken-recipe/
+            - generic [ref=e583]:
+              - img "chicken thighs topped with cilantro and lime pieces"
+            - generic [ref=e584]:
+              - paragraph [ref=e585]:
+                - generic [ref=e586]: Cilantro-Lime Chicken
+              - generic [ref=e587]:
+                - img "Star" [ref=e591]
+                - generic [ref=e592]:
+                  - generic [ref=e594]: 55 mins
+                  - button "Save recipe" [ref=e595]:
+                    - img [ref=e596]
+        - generic [ref=e598]: Advertisement - Continue Reading Below
+    - contentinfo [ref=e600]:
+      - generic [ref=e601]:
+        - generic [ref=e602]:
+          - link "Delish" [ref=e603] [cursor=pointer]:
+            - /url: /
+            - img "Logo"
+          - generic [ref=e604]:
+            - link "x" [ref=e606] [cursor=pointer]:
+              - /url: https://x.com/delish
+              - img "x" [ref=e607]
+            - link "tiktok" [ref=e609] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@delish?lang=en
+              - img "tiktok" [ref=e610]
+            - link "youtube" [ref=e612] [cursor=pointer]:
+              - /url: https://www.youtube.com/c/delish?sub_confirmation=1
+              - img "youtube" [ref=e613]
+            - link "facebook" [ref=e615] [cursor=pointer]:
+              - /url: https://www.facebook.com/delish
+              - img "facebook" [ref=e616]
+            - link "instagram" [ref=e618] [cursor=pointer]:
+              - /url: http://instagram.com/delish
+              - img "instagram" [ref=e619]
+            - link "pinterest" [ref=e621] [cursor=pointer]:
+              - /url: http://www.pinterest.com/Delish/?auto_follow=1
+              - img "pinterest" [ref=e622]
+        - navigation "Footer" [ref=e623]:
+          - link "Newsletter" [ref=e624] [cursor=pointer]:
+            - /url: https://delish.com/email/delish-newsletter
+          - link "Subscribe" [ref=e625] [cursor=pointer]:
+            - /url: https://store.delish.com/delish-unlimited-all-access-membership-2999.html?cds_tracking_code=del_footer
+          - link "Manage Subscription" [ref=e626] [cursor=pointer]:
+            - /url: https://service.delish.com/login?redirect=%2F
+          - link "About Us" [ref=e627] [cursor=pointer]:
+            - /url: /about/a26446372/about-us-contact-information-team-masthead/
+          - link "Delish Test Kitchen" [ref=e628] [cursor=pointer]:
+            - /url: /about/a60636180/approved-delish-kitchen-testing-process/
+          - link "Media Kit" [ref=e629] [cursor=pointer]:
+            - /url: https://www.delishmediakit.com/r5/home.asp
+          - link "Community Guidelines" [ref=e630] [cursor=pointer]:
+            - /url: /about/a41645/community-guidelines/
+          - link "Advertise With Us" [ref=e631] [cursor=pointer]:
+            - /url: /about/a41646/advertise-delish/
+          - link "Delish Membership Support" [ref=e632] [cursor=pointer]:
+            - /url: mailto:membersupport@delish.com
+          - link "Turn off Web Notifications" [ref=e633] [cursor=pointer]:
+            - /url: /about/a61795077/how-to-turn-off-web-notifications/
+        - img "Hearst Lifestyle and Design Group - A Part of Hearst Digital Media" [ref=e634]
+        - paragraph [ref=e635]: A Part of Hearst Digital Media
+        - paragraph [ref=e636]: We may earn commission from links on this page, but we only recommend products we back.
+        - paragraph [ref=e637]: ©2026 Hearst Magazine Media, Inc. All Rights Reserved.
+        - generic [ref=e638]:
+          - link "Privacy Notice" [ref=e639] [cursor=pointer]:
+            - /url: https://www.hearst.com/-/us-magazines-privacy-notice
+          - link "CA Notice at Collection" [ref=e640] [cursor=pointer]:
+            - /url: https://www.hearst.com/-/us-magazines-privacy-notice#_ADDITIONAL_INFO
+          - link "Your CA Privacy Rights/Shine the Light" [ref=e641] [cursor=pointer]:
+            - /url: https://www.hearst.com/-/us-magazines-privacy-notice#_ADDITIONAL_INFO
+          - link "DAA Industry Opt Out" [ref=e642] [cursor=pointer]:
+            - /url: https://www.hearst.com/-/us-magazines-privacy-notice#_OPT_OUTS
+          - link "Terms of Use" [ref=e643] [cursor=pointer]:
+            - /url: https://www.hearst.com/-/us-magazines-terms-of-use
+          - link "Site Map" [ref=e644] [cursor=pointer]:
+            - /url: /sitemap/
+        - link "Cookies Choices" [ref=e646] [cursor=pointer]:
+          - /url: "#"
+  - alert [ref=e647]
